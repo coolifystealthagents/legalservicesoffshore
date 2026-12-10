@@ -1,3 +1,4 @@
+import { PublishedServiceDirectory } from "./published-service-catalog";
 import type { CSSProperties } from 'react';
 import { Footer, Header, JsonLd, CTA, PageHero, SectionHead } from '../components';
 import { fleetServices } from '../fleet-data';
@@ -162,7 +163,9 @@ export default function Services() {
         </section>
 
         <CTA />
-      </main>
+
+      <PublishedServiceDirectory />
+</main>
       <Footer />
     </>
   );
