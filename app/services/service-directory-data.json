@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/demand-letter-drafting-support",
+        "title": "Attorney-Supervised Demand Packet Preparation",
+        "image": "/service-catalog/demand-letter-drafting-support.jpg"
+      },
+      {
+        "path": "/services/bilingual-spanish-legal-intake",
+        "title": "Bilingual English-Spanish Legal Intake",
+        "image": "/service-catalog/bilingual-spanish-legal-intake.jpg"
+      },
+      {
+        "path": "/services/case-file-management",
+        "title": "Case File Management",
+        "image": "/service-catalog/case-file-management.jpg"
+      },
+      {
+        "path": "/services/legal-document-translation-services",
+        "title": "Certified Legal Translation Coordination",
+        "image": "/service-catalog/legal-document-translation-services.jpg"
+      },
+      {
+        "path": "/services/closed-matter-file-digitization",
+        "title": "Closed-Matter Storage and Legacy File Digitization",
+        "image": "/service-catalog/closed-matter-file-digitization.jpg"
+      },
+      {
+        "path": "/services/contract-administration",
+        "title": "Contract Administration",
+        "image": "/service-catalog/contract-administration.jpg"
+      },
+      {
+        "path": "/services/e-discovery-support",
+        "title": "E-Discovery Support",
+        "image": "/service-catalog/e-discovery-support.jpg"
+      },
+      {
+        "path": "/services/immigration-case-administration",
+        "title": "Immigration Case Administration",
+        "image": "/service-catalog/immigration-case-administration.jpg"
+      },
+      {
+        "path": "/services/due-diligence-support-services",
+        "title": "Legal Due Diligence Support for Law Firms",
+        "image": "/service-catalog/due-diligence-support-services.jpg"
+      },
+      {
+        "path": "/services/legal-intake-support",
+        "title": "Legal Intake Support",
+        "image": "/service-catalog/legal-intake-support.jpg"
+      },
+      {
+        "path": "/services/legal-research-support",
+        "title": "Legal Research Support",
+        "image": "/service-catalog/legal-research-support.jpg"
+      },
+      {
+        "path": "/services/litigation-support-outsourcing",
+        "title": "Outsourced Litigation Support Services",
+        "image": "/service-catalog/litigation-support-outsourcing.jpg"
+      },
+      {
+        "path": "/services/personal-injury-paralegal-services",
+        "title": "Personal Injury Paralegal Support for Law Firms",
+        "image": "/service-catalog/personal-injury-paralegal-services.jpg"
+      },
+      {
+        "path": "/services/personal-injury-intake",
+        "title": "Practice-Area Intake for Personal Injury, Family Law and Immigration",
+        "image": "/service-catalog/personal-injury-intake.jpg"
+      },
+      {
+        "path": "/services/real-estate-legal-support",
+        "title": "Real Estate Legal Support",
+        "image": "/images/editorial/real-estate-legal.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/billing-and-time-entry-support",
+        "title": "Billing and Time Entry Support",
+        "image": "/images/editorial/billing-review.jpg"
+      },
+      {
+        "path": "/services/legal-bookkeeping-iolta",
+        "title": "Legal Trust Account Reconciliation Support",
+        "image": "/service-catalog/legal-bookkeeping-iolta.jpg"
+      },
+      {
+        "path": "/services/offshore-legal-billing-audit",
+        "title": "Outside Counsel Invoice and Time Entry Audit Support",
+        "image": "/service-catalog/offshore-legal-billing-audit.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/consultation-scheduling",
+        "title": "Attorney Consultation Scheduling",
+        "image": "/service-catalog/consultation-scheduling.jpg"
+      },
+      {
+        "path": "/services/legal-calendar-and-deadline-management",
+        "title": "Law Firm Calendar & Deadline Management",
+        "image": "/service-catalog/legal-calendar-and-deadline-management.jpg"
+      },
+      {
+        "path": "/services/retainer-agreement-follow-up",
+        "title": "Retainer Agreement Follow-Up",
+        "image": "/service-catalog/retainer-agreement-follow-up.jpg"
+      },
+      {
+        "path": "/services/case-task-reminder-and-deadline-tracking-reports",
+        "title": "Status Reports as Task Reminder and Case Tracking Tool",
+        "image": "/service-catalog/case-task-reminder-and-deadline-tracking-reports.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/corporate-records-support",
+        "title": "Corporate Records Support",
+        "image": "/images/editorial/corporate-records.jpg"
+      },
+      {
+        "path": "/services/chain-of-custody-document-scanning",
+        "title": "Documented Chain-of-Custody Document Digitization",
+        "image": "/service-catalog/chain-of-custody-document-scanning.jpg"
+      },
+      {
+        "path": "/services/draft-case-status-reports",
+        "title": "Draft Case Status Reports Service for Law Firms",
+        "image": "/service-catalog/draft-case-status-reports.jpg"
+      },
+      {
+        "path": "/services/intake-analytics-reporting",
+        "title": "Intake Analytics and Conversion Logging",
+        "image": "/service-catalog/intake-analytics-reporting.jpg"
+      },
+      {
+        "path": "/services/intake-form-completion",
+        "title": "Legal Intake Form Completion and CRM Data Entry",
+        "image": "/service-catalog/intake-form-completion.jpg"
+      },
+      {
+        "path": "/services/reporting-and-qa",
+        "title": "Legal Reporting and QA",
+        "image": "/images/editorial/reporting-qa.webp"
+      },
+      {
+        "path": "/services/litigation-document-review",
+        "title": "Litigation Document Review",
+        "image": "/service-catalog/litigation-document-review.jpg"
+      },
+      {
+        "path": "/services/ocr-searchable-legal-documents",
+        "title": "OCR and Full-Text Searchable Legal Records",
+        "image": "/service-catalog/ocr-searchable-legal-documents.jpg"
+      },
+      {
+        "path": "/services/monthly-portfolio-case-status-updates",
+        "title": "Recurring Monthly Case Report Updates for Law Firm Portfolios",
+        "image": "/service-catalog/monthly-portfolio-case-status-updates.jpg"
+      },
+      {
+        "path": "/services/original-evidentiary-document-handling",
+        "title": "Secure Handling of Original and Evidentiary Documents",
+        "image": "/service-catalog/original-evidentiary-document-handling.jpg"
+      },
+      {
+        "path": "/services/legal-trademark-monitoring",
+        "title": "Trademark Filing and Opposition Monitoring Support for Law Firms",
+        "image": "/service-catalog/legal-trademark-monitoring.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/law-firm-call-answering",
+        "title": "Dedicated Legal Call Answering Support",
+        "image": "/service-catalog/law-firm-call-answering.jpg"
+      },
+      {
+        "path": "/services/offshore-legal-client-communication-support",
+        "title": "Managed Law Firm Client Communication and Inquiry Support",
+        "image": "/service-catalog/offshore-legal-client-communication-support.jpg"
+      },
+      {
+        "path": "/services/lead-screening",
+        "title": "Web Inquiry and Chat Lead Screening",
+        "image": "/service-catalog/lead-screening.jpg"
+      }
+    ]
+  }
+]

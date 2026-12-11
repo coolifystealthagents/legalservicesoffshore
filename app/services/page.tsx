@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { PublishedServiceDirectory } from "./published-service-catalog";
 import type { CSSProperties } from 'react';
 import { Footer, Header, JsonLd, CTA, PageHero, SectionHead } from '../components';
@@ -66,41 +68,7 @@ export default function Services() {
           actions={<a className="cf-btn" href="/contact-us">Map a support role ↗</a>}
         />
 
-        <section className="cf-section">
-          <div className="cf-container">
-            <SectionHead
-              eyebrow="Choose the queue first"
-              title={<>Eleven legal support lanes.</>}
-              copy="Start with work that has consistent inputs, a repeatable preparation method, and a clear definition of done. A named queue is easier to train and easier to review."
-            />
-            <div className="cf-lanes">
-              {fleetServices.map((service, index) => (
-                <a
-                  className="cf-lane"
-                  href={`/services/${service.slug}`}
-                  key={service.slug}
-                  data-tilt
-                  data-tilt-strength="3"
-                  data-reveal
-                  style={{ '--cf-delay': `${(index % 2) * 60}ms` } as CSSProperties}
-                >
-                  <span className="cf-lane-label">Legal lane · {laneLabels[service.slug] || 'Operations'}</span>
-                  <div>
-                    <h3>{service.title}</h3>
-                    <p>{service.desc}</p>
-                    <div className="cf-lane-tags">
-                      {(laneTags[service.slug] || []).map((tag) => <span key={tag}>{tag}</span>)}
-                    </div>
-                  </div>
-                  <span className="cf-lane-arrow" aria-hidden="true">↗</span>
-                  <div className="cf-lane-foot">
-                    <span>Review scope and controls</span>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </div>
-        </section>
+        <UnifiedServicesDirectory/>
 
         <section className="cf-section cf-section--sand">
           <div className="cf-container">
@@ -164,7 +132,7 @@ export default function Services() {
 
         <CTA />
 
-      <PublishedServiceDirectory />
+      <></>
 </main>
       <Footer />
     </>
