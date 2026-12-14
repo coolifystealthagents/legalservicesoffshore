@@ -1121,6 +1121,18 @@
       {
         "title": "Confirm the source behind recorded deadline dates",
         "description": "Start with the firm calendar, approved source list, and attorney-confirmed deadlines. Record deadline type and governing reference before marking a pending calendar update."
+      },
+      {
+        "title": "Keep the source date and review status on the same record",
+        "description": "Record the matter ID, event type, date and time zone, and original notice or docket reference. Use the firm's documented status labels to distinguish a date taken from a source from a date the responsible attorney has confirmed. Include a backup owner for acknowledgment when the matter team has defined one."
+      },
+      {
+        "title": "Identify linked deadlines affected by an updated notice",
+        "description": "When an event changes, compare the new notice with the existing calendar entry and open tasks. List associated deadlines or preparation dates that may require review, retaining their source records and current status. Send the comparison to counsel without changing an unconfirmed legal deadline."
+      },
+      {
+        "title": "Carry the attorney's confirmation into reminders and reports",
+        "description": "After counsel confirms the calendar entry, record the confirming person and date. Update approved reminders and check which task owners must acknowledge the change. Keep open questions visible in the matter report and archive superseded entries under the firm's records procedure."
       }
     ],
     "deliverable": "A legal calendar with source references and due-date confirmation owners.",
@@ -1140,8 +1152,17 @@
       {
         "question": "When should an open item go back for review?",
         "answer": "For a conflicting notice or date that counsel has not confirmed, keep the item open. Send the original records and the decision needed to the responsible attorney, then record the resolution in the handoff."
+      },
+      {
+        "question": "What should be included when counsel reviews a changed court date?",
+        "answer": "Include the matter ID, prior and current source references, exact change shown, time zone, and any linked tasks due for review. Identify which calendar entries are confirmed and which still need counsel's decision."
+      },
+      {
+        "question": "How do we prevent a tentative date from becoming an approved reminder?",
+        "answer": "Use separate statuses for source dates, dates pending attorney review, and dates confirmed by counsel. Only the firm-approved confirmed record feeds the final reminder workflow."
       }
-    ]
+    ],
+    "additionalExample": "A revised hearing notice gives a new start time but is silent about a briefing date. The assistant preserves both versions, highlights the possible dependency in the review packet, and marks the briefing date as awaiting counsel confirmation. After counsel records a decision, the approved date and reminder owner are updated together."
   },
   "legal-document-translation-services": {
     "title": "Certified Legal Translation Coordination",
