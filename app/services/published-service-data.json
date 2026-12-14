@@ -17,12 +17,16 @@
       {
         "title": "Practice-area intake coverage",
         "description": "Prepare the completed handoff and any unresolved items together. A confidential intake log with approved fields, conflicts status and attorney routing."
+      },
+      {
+        "title": "Send counsel an intake record they can check",
+        "description": "Start with the approved intake template, callback details, and routing rules. Record the reported issue, relevant dates, and preferred contact while preserving the client's wording."
       }
     ],
     "deliverable": "A confidential intake log with approved fields, conflicts status and attorney routing.",
     "photo": "/service-catalog/legal-intake-support.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains an intake packet with verified contact path and open questions. Counsel can see which details were reported and what follow-up has been scheduled.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a possible urgent deadline or a conflict question, keep the item open. Send the original records and the decision needed to the authorized intake attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -53,12 +61,16 @@
       {
         "title": "Escalation and disclaimer protocols",
         "description": "Prepare the completed handoff and any unresolved items together. A call intake record and callback queue with approved scripts and urgency criteria."
+      },
+      {
+        "title": "Give intake a usable call record",
+        "description": "Start with approved call scripts, coverage roster, and confidentiality instructions. Record callback details and the caller's stated purpose using approved routing terms."
       }
     ],
     "deliverable": "A call intake record and callback queue with approved scripts and urgency criteria.",
     "photo": "/service-catalog/law-firm-call-answering.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a call log with routed owner and promised follow-up. The receiving team can verify what the caller said and when the next response is due.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -68,6 +80,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an urgent deadline or request for advice that needs an attorney, keep the item open. Send the original records and the decision needed to the legal intake lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -89,12 +105,16 @@
       {
         "title": "English-language written record delivery",
         "description": "Prepare the completed handoff and any unresolved items together. A bilingual intake checklist with language preference, approved scripts and follow-up ownership."
+      },
+      {
+        "title": "Record the caller's preferred language and source details",
+        "description": "Start with authorized intake fields, approved Spanish scripts, and counsel's review path. Capture the caller's wording neutrally and check how names and dates should appear."
       }
     ],
     "deliverable": "A bilingual intake checklist with language preference, approved scripts and follow-up ownership.",
     "photo": "/service-catalog/bilingual-spanish-legal-intake.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a bilingual intake summary with appropriate confidentiality and follow-up owner. Counsel can locate the original contact details and distinguish reported facts from open questions.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -104,6 +124,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a question requiring legal advice or an interpreter qualified for a proceeding, keep the item open. Send the original records and the decision needed to the responsible intake attorney or coordinator, then record the resolution in the handoff."
       }
     ]
   },
@@ -125,12 +149,16 @@
       {
         "title": "Intake form by practice area",
         "description": "Prepare the completed handoff and any unresolved items together. A practice-area triage record with date, source and attorney assignment."
+      },
+      {
+        "title": "Record the incident without interpreting the claim",
+        "description": "Start with the approved intake form, contact details, and allowed request paths. Capture the caller's timeline and note which records they have or still need to provide."
       }
     ],
     "deliverable": "A practice-area triage record with date, source and attorney assignment.",
     "photo": "/service-catalog/personal-injury-intake.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a structured intake record and callback queue. The reviewer can see caller-reported facts without treating them as verified case findings.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -140,6 +168,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a reported time-sensitive issue or question about case value, keep the item open. Send the original records and the decision needed to the intake attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -161,12 +193,16 @@
       {
         "title": "Reporting on signed vs pending agreements",
         "description": "Prepare the completed handoff and any unresolved items together. A retainer status register with approved versions, reminders and signer receipts."
+      },
+      {
+        "title": "Use the approved retainer version for follow-up",
+        "description": "Start with the approved agreement, signer list, and confirmed contact instructions. Check signature status and preserve the exact approved version when preparing reminders."
       }
     ],
     "deliverable": "A retainer status register with approved versions, reminders and signer receipts.",
     "photo": "/service-catalog/retainer-agreement-follow-up.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a retainer status record with correspondence and pending approvals. The firm can trace signatures and follow-up to the approved engagement document.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -176,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request to change engagement scope, terms, or rates, keep the item open. Send the original records and the decision needed to the responsible attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -197,12 +237,16 @@
       {
         "title": "Document gathering from prospects",
         "description": "Prepare the completed handoff and any unresolved items together. An intake record with completeness checks and private CRM handoff."
+      },
+      {
+        "title": "Review incomplete fields before requesting more information",
+        "description": "Start with the approved form, caller-supplied facts, and confidential storage instructions. Mark verified fields and leave unclear responses pending authorized follow-up."
       }
     ],
     "deliverable": "An intake record with completeness checks and private CRM handoff.",
     "photo": "/service-catalog/intake-form-completion.jpg",
     "alt": "A practical bottleneck being resolved",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a completed intake draft and explicit list of remaining fields. The reviewer can see which information was provided and which still needs verification.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -212,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing detail that may affect scope or conflict review, keep the item open. Send the original records and the decision needed to the intake attorney or coordinator, then record the resolution in the handoff."
       }
     ]
   },
@@ -233,12 +281,16 @@
       {
         "title": "Reporting cadence and format for partners",
         "description": "Prepare the completed handoff and any unresolved items together. An intake activity report with channel, status and approved conversion definitions."
+      },
+      {
+        "title": "Report intake counts using stable definitions",
+        "description": "Start with the permitted intake export, reporting period, and source or stage definitions. Reconcile distinct inquiries against follow-up status before aggregating by approved category."
       }
     ],
     "deliverable": "An intake activity report with channel, status and approved conversion definitions.",
     "photo": "/service-catalog/intake-analytics-reporting.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains an intake report with denominators and data quality notes. The firm can reproduce the totals without exposing confidential caller details.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -248,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an apparent spike caused by duplicate records or a new status definition, keep the item open. Send the original records and the decision needed to the intake operations reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -269,12 +325,16 @@
       {
         "title": "Quality control and reviewer training",
         "description": "Prepare the completed handoff and any unresolved items together. A document coding index with source identifiers, reviewer notes and restricted materials."
+      },
+      {
+        "title": "Record review flags for counsel to resolve",
+        "description": "Start with counsel's prescribed criteria, authorized review materials, and access rules. Tag records with approved administrative categories and record where source evidence is unclear."
       }
     ],
     "deliverable": "A document coding index with source identifiers, reviewer notes and restricted materials.",
     "photo": "/service-catalog/litigation-document-review.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a flagged review queue and document reference list. The attorney can reproduce the source observation and decide the document's treatment.",
     "start": "Bring the authorized matter source, evidence reference and attorney instructions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -284,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized matter source, evidence reference and attorney instructions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a potential privilege decision or disputed relevance, keep the item open. Send the original records and the decision needed to the supervising litigation attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -305,12 +369,16 @@
       {
         "title": "Deposition and Trial Binder Assistance",
         "description": "Prepare the completed handoff and any unresolved items together. A litigation worklist with exhibit references, dates and attorney review ownership."
+      },
+      {
+        "title": "Keep litigation tasks attached to the matter schedule",
+        "description": "Start with the approved litigation calendar, document index, and counsel's work instructions. Track assignment, status, and document version for tasks prepared for attorney review."
       }
     ],
     "deliverable": "A litigation worklist with exhibit references, dates and attorney review ownership.",
     "photo": "/service-catalog/litigation-support-outsourcing.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a matter worklist with source references and held items. The team can link every prepared item to an assigned task and next decision.",
     "start": "Bring the authorized matter source, evidence reference and attorney instructions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -320,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized matter source, evidence reference and attorney instructions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a conflicting date or document affecting a filing, keep the item open. Send the original records and the decision needed to the responsible attorney or litigation coordinator, then record the resolution in the handoff."
       }
     ]
   },
@@ -341,12 +413,16 @@
       {
         "title": "Contract types and templates supported",
         "description": "Prepare the completed handoff and any unresolved items together. A contract inventory with obligation dates, approval records and open exceptions."
+      },
+      {
+        "title": "Track obligations using the executed version",
+        "description": "Start with the signed agreement, amendments, ownership matrix, and review timetable. Link each recorded obligation to a source clause and confirm effective dates."
       }
     ],
     "deliverable": "A contract inventory with obligation dates, approval records and open exceptions.",
     "photo": "/service-catalog/contract-administration.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a source-linked obligation register and decision queue. An owner can inspect the active provision behind every monitored milestone.",
     "start": "Bring the approved corporate record, matter scope and counsel review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -356,6 +432,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved corporate record, matter scope and counsel review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an amendment that appears to conflict with earlier language, keep the item open. Send the original records and the decision needed to the authorized contract or legal owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -421,12 +501,16 @@
       {
         "title": "Diligence Reporting and Tracking",
         "description": "Prepare the completed handoff and any unresolved items together. A due diligence index with source, request history and unresolved document gaps."
+      },
+      {
+        "title": "Log evidence and open questions by diligence topic",
+        "description": "Start with the request list, authorized data room, and agreed review categories. Index responsive documents and note gaps, dates, and conflicting source evidence."
       }
     ],
     "deliverable": "A due diligence index with source, request history and unresolved document gaps.",
     "photo": "/service-catalog/due-diligence-support-services.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a due diligence evidence index and open-item register. Each open request is tied to the corresponding topic, source, and reviewer.",
     "start": "Bring the approved corporate record, matter scope and counsel review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -436,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved corporate record, matter scope and counsel review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a file carrying unexpected sensitivity or unclear completeness, keep the item open. Send the original records and the decision needed to the supervising legal or transaction owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -501,12 +589,16 @@
       {
         "title": "Case status reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A case workspace index, task register and attorney-confirmed deadline list."
+      },
+      {
+        "title": "Keep active and superseded case records distinct",
+        "description": "Start with the firm file index, matter IDs, document naming rules, and access limits. Match versions to their source and record why a file was added or superseded."
       }
     ],
     "deliverable": "A case workspace index, task register and attorney-confirmed deadline list.",
     "photo": "/service-catalog/case-file-management.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a versioned case inventory and missing-items queue. The team can find the current authorized copy while preserving the document history.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -516,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an inconsistent matter identifier or uncertain privilege marking, keep the item open. Send the original records and the decision needed to the firm's matter custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -537,12 +633,16 @@
       {
         "title": "Delivery formats for review platforms and DMS import",
         "description": "Prepare the completed handoff and any unresolved items together. A searchable document set with originals, indexing and OCR exception notes."
+      },
+      {
+        "title": "Compare searchable output with scan originals",
+        "description": "Start with the secure scans, approved OCR procedure, and quality sampling criteria. Check a representative page sample for missing text, dates, or identifying headers."
       }
     ],
     "deliverable": "A searchable document set with originals, indexing and OCR exception notes.",
     "photo": "/service-catalog/ocr-searchable-legal-documents.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a verified OCR inventory with incomplete pages identified. Legal staff can locate the scan original where searchable text differs.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -552,6 +652,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a scan with unreadable text or confidentiality restrictions, keep the item open. Send the original records and the decision needed to the authorized records reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -573,12 +677,16 @@
       {
         "title": "Return or certified destruction of originals",
         "description": "Prepare the completed handoff and any unresolved items together. A document transformation log with source IDs and authorized custody records."
+      },
+      {
+        "title": "Preserve custody when originals are scanned",
+        "description": "Start with the firm custody procedure, authorized originals, and scan inventory. Log receipt, scanning, verification, and return as separate events using recorded identifiers."
       }
     ],
     "deliverable": "A document transformation log with source IDs and authorized custody records.",
     "photo": "/service-catalog/chain-of-custody-document-scanning.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a linked scan register and dated custody history. The authorized reviewer can account for each original and its verified digital copy.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -588,6 +696,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unexplained change in page count or custody gap, keep the item open. Send the original records and the decision needed to the authorized evidence custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -609,12 +721,16 @@
       {
         "title": "Confidentiality and secure transport protocols",
         "description": "Prepare the completed handoff and any unresolved items together. An original evidence inventory with custody transfers and restricted access logs."
+      },
+      {
+        "title": "Preserve the original item and its movement history",
+        "description": "Start with the evidence inventory, approved storage process, and transfer authorization. Record recipient, date, location, and condition whenever an item is transferred."
       }
     ],
     "deliverable": "An original evidence inventory with custody transfers and restricted access logs.",
     "photo": "/service-catalog/original-evidentiary-document-handling.jpg",
     "alt": "Receiving the first work item of a shift",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains an evidence item register and transfer log. The responsible attorney can verify what was moved, when, and by whom.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -624,6 +740,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unexpected condition change or unexplained custody gap, keep the item open. Send the original records and the decision needed to the authorized document custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -645,12 +765,16 @@
       {
         "title": "Storage room clearance and records disposition",
         "description": "Prepare the completed handoff and any unresolved items together. A closed-matter indexing packet with record class and retention approval."
+      },
+      {
+        "title": "Capture archive context and indexing evidence",
+        "description": "Start with approved closed matter files, scan specifications, and the firm archive taxonomy. Separate source from working copies and check completeness and legibility against the index."
       }
     ],
     "deliverable": "A closed-matter indexing packet with record class and retention approval.",
     "photo": "/service-catalog/closed-matter-file-digitization.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains an indexed digital file set and scan exception log. A reviewer can verify page count, source location, and recorded custody.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -660,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unidentified original or missing page in an archival record, keep the item open. Send the original records and the decision needed to the authorized archive custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -681,12 +809,16 @@
       {
         "title": "Production and QC Support",
         "description": "Prepare the completed handoff and any unresolved items together. An e-discovery evidence queue with agreed coding tags and attorney escalations."
+      },
+      {
+        "title": "Preserve the evidence behind discovery status",
+        "description": "Start with counsel's instructions, collection identifiers, approved processing rules, and access list. Track source custody and document status and route duplicates or unclear markings for review."
       }
     ],
     "deliverable": "An e-discovery evidence queue with agreed coding tags and attorney escalations.",
     "photo": "/service-catalog/e-discovery-support.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a source-linked discovery queue and exception report. The reviewer can confirm who made disposition decisions and where source records are retained.",
     "start": "Bring the authorized matter source, evidence reference and attorney instructions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -696,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized matter source, evidence reference and attorney instructions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a potential privilege or scope question, keep the item open. Send the original records and the decision needed to the supervising attorney or discovery lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -717,12 +853,16 @@
       {
         "title": "Legal Intake Support",
         "description": "Prepare the completed handoff and any unresolved items together. An immigration matter packet tracker with filing inputs and attorney escalation notes."
+      },
+      {
+        "title": "Separate document readiness from eligibility review",
+        "description": "Start with the attorney-approved checklist, case record, and authorized client documents. Track missing or inconsistent materials using secure references and confirmed filing milestones."
       }
     ],
     "deliverable": "An immigration matter packet tracker with filing inputs and attorney escalation notes.",
     "photo": "/service-catalog/immigration-case-administration.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a controlled filing-readiness checklist and assigned questions. Counsel can identify which documents are ready and which decisions are pending.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -732,6 +872,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing required document or an eligibility question, keep the item open. Send the original records and the decision needed to the supervising immigration attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -753,12 +897,16 @@
       {
         "title": "Litigation Document Review and Case Intake Support",
         "description": "Prepare the completed handoff and any unresolved items together. A personal injury case evidence index with chronology and attorney-review notes."
+      },
+      {
+        "title": "Use a sourced timeline for case support",
+        "description": "Start with approved matter materials, event dates, and the supervising attorney's priorities. Organize authorized records by event without asserting causation or legal significance."
       }
     ],
     "deliverable": "A personal injury case evidence index with chronology and attorney-review notes.",
     "photo": "/service-catalog/personal-injury-paralegal-services.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a sourced chronology with open evidence requests. Counsel can verify dates and source material independently.",
     "start": "Bring the authorized matter source, evidence reference and attorney instructions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -768,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized matter source, evidence reference and attorney instructions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a gap or conflict in treatment or incident records, keep the item open. Send the original records and the decision needed to the supervising attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -833,12 +985,16 @@
       {
         "title": "Client Communication and Reporting Format",
         "description": "Prepare the completed handoff and any unresolved items together. A draft matter status report with the source, owner and subsequent date for each open issue."
+      },
+      {
+        "title": "Support each status statement with a source",
+        "description": "Start with the case action log, approved reporting format, and dated matter evidence. Distinguish completed events from requested next steps before drafting the report."
       }
     ],
     "deliverable": "A draft matter status report with the source, owner and subsequent date for each open issue.",
     "photo": "/service-catalog/draft-case-status-reports.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a draft update and source checklist. Counsel can trace the draft facts and approve the final wording.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -848,6 +1004,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a status statement that requires legal analysis or client commitment, keep the item open. Send the original records and the decision needed to the supervising attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -869,12 +1029,16 @@
       {
         "title": "Turnaround and Delivery Schedule",
         "description": "Prepare the completed handoff and any unresolved items together. A portfolio reporting pack with matter dates, open tasks and staged attorney sign-off."
+      },
+      {
+        "title": "Keep portfolio updates aligned to firm records",
+        "description": "Start with the matter list, approved status labels, and reporting cutoffs. Reconcile report dates to case-level evidence and flag conflicting status records."
       }
     ],
     "deliverable": "A portfolio reporting pack with matter dates, open tasks and staged attorney sign-off.",
     "photo": "/service-catalog/monthly-portfolio-case-status-updates.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a monthly status report with sources and outstanding approvals. The reviewer can verify each reported update and contact the assigned matter owner.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -884,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a material change that lacks counsel confirmation, keep the item open. Send the original records and the decision needed to the portfolio attorney or case manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -905,12 +1073,16 @@
       {
         "title": "How Reports Are Maintained Over Time",
         "description": "Prepare the completed handoff and any unresolved items together. A linked case task tracker with reminders, timestamps and authorized deadline evidence."
+      },
+      {
+        "title": "Identify each pending task by matter and reviewer",
+        "description": "Start with the matter action list, attorney-confirmed dates, and status labels. Compare reminder tasks with the latest schedule and flag ownership gaps."
       }
     ],
     "deliverable": "A linked case task tracker with reminders, timestamps and authorized deadline evidence.",
     "photo": "/service-catalog/case-task-reminder-and-deadline-tracking-reports.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a matter status report with reminders and outstanding decisions. Everyone can see what is due and which source governs the date.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -920,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a date changed without confirmed authorization, keep the item open. Send the original records and the decision needed to the designated matter attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -941,12 +1117,16 @@
       {
         "title": "Reminder and escalation protocol",
         "description": "Prepare the completed handoff and any unresolved items together. A legal calendar with source references and due-date confirmation owners."
+      },
+      {
+        "title": "Confirm the source behind recorded deadline dates",
+        "description": "Start with the firm calendar, approved source list, and attorney-confirmed deadlines. Record deadline type and governing reference before marking a pending calendar update."
       }
     ],
     "deliverable": "A legal calendar with source references and due-date confirmation owners.",
     "photo": "/service-catalog/legal-calendar-and-deadline-management.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a matter deadline register with source and confirmation status. Team members can distinguish source dates from attorney-confirmed dates.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -956,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a conflicting notice or date that counsel has not confirmed, keep the item open. Send the original records and the decision needed to the responsible attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -977,12 +1161,16 @@
       {
         "title": "Turnaround, Confidentiality and Handoff to Case Files",
         "description": "Prepare the completed handoff and any unresolved items together. A translation request record with confidentiality, language and certification evidence."
+      },
+      {
+        "title": "Track ambiguous terms during translation review",
+        "description": "Start with authorized source documents, the approved terminology list, and the target language brief. Keep a parallel source reference and flag terms whose meaning depends on legal context."
       }
     ],
     "deliverable": "A translation request record with confidentiality, language and certification evidence.",
     "photo": "/service-catalog/legal-document-translation-services.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a versioned translation draft with a term review log. The reviewer can find each questioned phrase in its source and translation.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -992,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request for certified translation or an ambiguous legal term, keep the item open. Send the original records and the decision needed to the attorney or qualified language reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -1013,12 +1205,16 @@
       {
         "title": "Reminder and confirmation workflow",
         "description": "Prepare the completed handoff and any unresolved items together. An attorney consultation schedule with caller details and booking approval status."
+      },
+      {
+        "title": "Verify the meeting purpose and intake path",
+        "description": "Start with authorized appointment categories, attorney availability, and secure callback details. Confirm the preferred time and required client materials before sending approved logistics."
       }
     ],
     "deliverable": "An attorney consultation schedule with caller details and booking approval status.",
     "photo": "/service-catalog/consultation-scheduling.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a confirmed consultation calendar and pending preparation list. The attorney sees the inquiry scope and what the caller was told to prepare.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1028,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request for legal advice in a scheduling call, keep the item open. Send the original records and the decision needed to the designated attorney or intake supervisor, then record the resolution in the handoff."
       }
     ]
   },
@@ -1049,12 +1249,16 @@
       {
         "title": "Handoff to attorney and conflict-check process",
         "description": "Prepare the completed handoff and any unresolved items together. A web and chat intake register with follow-up owner and approved eligibility questions."
+      },
+      {
+        "title": "Keep intake screening tied to approved questions",
+        "description": "Start with the firm's intake criteria, conflict routing rules, and authorized notes. Record answers from the approved questions and flag uncertain facts confidentially."
       }
     ],
     "deliverable": "A web and chat intake register with follow-up owner and approved eligibility questions.",
     "photo": "/service-catalog/lead-screening.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains an intake screening summary with unclear or missing details. Counsel can review the stated facts and retain responsibility for acceptance.",
     "start": "Bring the approved intake fields, client permission and attorney routing protocol. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1064,6 +1268,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved intake fields, client permission and attorney routing protocol. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a possible conflict or question about accepting a matter, keep the item open. Send the original records and the decision needed to the authorized intake attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -1085,12 +1293,16 @@
       {
         "title": "Process and Security",
         "description": "intake of invoices from your e-billing system, reviewer qualifications, confidentiality safeguards, and escalation path for disputed entries. Prepare the completed handoff and any unresolved items together. An outside counsel billing review packet with line references, rule sources and owner decisions."
+      },
+      {
+        "title": "Tie each sampled charge to applicable guidance",
+        "description": "Start with engagement terms, panel billing rules, and approved sample invoices. Record source lines and the specific guideline behind each flagged discrepancy."
       }
     ],
     "deliverable": "An outside counsel billing review packet with line references, rule sources and owner decisions.",
     "photo": "/service-catalog/offshore-legal-billing-audit.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a sourced invoice review and issue list. The reviewer can reproduce each finding using the same evidence and rule version.",
     "start": "Bring the approved corporate record, matter scope and counsel review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1100,6 +1312,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved corporate record, matter scope and counsel review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a question requiring interpretation of an engagement or firm policy, keep the item open. Send the original records and the decision needed to the authorized billing reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -1121,12 +1337,16 @@
       {
         "title": "Deliverables",
         "description": "managed correspondence, inquiry logs and response-time reports. Prepare the completed handoff and any unresolved items together. A client communication worklist with approved drafts, urgency and attorney follow-up."
+      },
+      {
+        "title": "Use only approved case information in client updates",
+        "description": "Start with the authorized case status, communication template, and recipient instructions. Confirm recipient and status version before preparing a routine update for review."
       }
     ],
     "deliverable": "A client communication worklist with approved drafts, urgency and attorney follow-up.",
     "photo": "/service-catalog/offshore-legal-client-communication-support.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains a client contact record with verified source and next action. The firm can trace every authorized update back to the case record.",
     "start": "Bring the authorized case file, last verified status and supervising lawyer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1136,6 +1356,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized case file, last verified status and supervising lawyer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request for advice or an unconfirmed development, keep the item open. Send the original records and the decision needed to the responsible attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -1157,12 +1381,16 @@
       {
         "title": "Client-Ready Watch Reports",
         "description": "formatted summaries of conflicts for attorney review and advice. Prepare the completed handoff and any unresolved items together. A trademark monitoring register with filing references, alert dates and counsel review."
+      },
+      {
+        "title": "Record the source of each monitoring alert",
+        "description": "Start with approved watch terms, the authorized reporting interval, and public record references. Capture the alert date and source identifier and flag items for attorney assessment."
       }
     ],
     "deliverable": "A trademark monitoring register with filing references, alert dates and counsel review.",
     "photo": "/service-catalog/legal-trademark-monitoring.jpg",
     "alt": "Receiving the first work item of a shift",
-    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules.",
+    "owner": "Licensed counsel controls legal advice, strategy, privilege, final documents and deadlines. Assistants support approved administrative tasks inside the firm's access rules. The review packet contains an alert register with source snapshots and review priorities. Counsel can locate each reported record and distinguish observations from legal determinations.",
     "start": "Bring the approved corporate record, matter scope and counsel review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1172,6 +1400,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved corporate record, matter scope and counsel review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a potential conflict requiring legal interpretation, keep the item open. Send the original records and the decision needed to the supervising trademark attorney, then record the resolution in the handoff."
       }
     ]
   }

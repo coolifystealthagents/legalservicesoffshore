@@ -1,0 +1,30 @@
+{
+  "real-estate-legal-support": {
+    "heading": "Reconcile property documents by transaction",
+    "setup": "Start with the authorized transaction checklist, property identifiers, and responsibility list. Index the correct contract versions and note if requested source documents are absent.",
+    "review": "The review packet contains a transaction file index and unresolved document checklist. A reviewer can locate the governing instrument for each property record.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a conflict between property descriptions or transaction deadlines, keep the item open. Send the original records and the decision needed to the supervising real estate attorney, then record the resolution in the handoff."
+  },
+  "billing-and-time-entry-support": {
+    "heading": "Verify entries are tied to the correct legal matter",
+    "setup": "Start with approved time records, matter numbers, and client billing requirements. Check identifiers and source references before preparing entries for attorney review.",
+    "review": "The review packet contains a staged matter billing queue with source exceptions. Each prepared entry can be verified without altering the attorney's original record.",
+    "question": "When should an open item go back for review?",
+    "answer": "For an inconsistent time description or disputed matter code, keep the item open. Send the original records and the decision needed to the billing attorney or manager, then record the resolution in the handoff."
+  },
+  "corporate-records-support": {
+    "heading": "Tie corporate records to the correct entity",
+    "setup": "Start with the entity register, meeting record inventory, and authorized approval documents. Check corporate names and dates before indexing decisions in the entity file.",
+    "review": "The review packet contains an entity document index and approval exceptions. Authorized staff can locate the recorded approval and applicable entity.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a duplicate resolution or missing signature record, keep the item open. Send the original records and the decision needed to the corporate records owner or attorney, then record the resolution in the handoff."
+  },
+  "reporting-and-qa": {
+    "heading": "Sample legal support work with an approved checklist",
+    "setup": "Start with the current workflow criteria, authorized case sample, and reporting period. Record omissions and inconsistencies without making substantive legal determinations.",
+    "review": "The review packet contains a QA summary with evidence references and assigned actions. Each finding links to a recorded checklist item and an authorized sample.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a finding involving privilege, legal scope, or procedural interpretation, keep the item open. Send the original records and the decision needed to the supervising counsel or quality owner, then record the resolution in the handoff."
+  }
+}
