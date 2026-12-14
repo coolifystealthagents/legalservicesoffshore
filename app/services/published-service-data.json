@@ -363,9 +363,13 @@
     "title": "Outsourced Legal Research Support",
     "group": "litigation",
     "existing": true,
-    "example": "Two authorities appear to treat similar facts differently. The desk links the appropriate sources and leaves interpretation and strategy with counsel.",
+    "example": "Two authorities appear to treat similar facts differently. The desk links the appropriate sources and leaves interpretation and strategy with counsel. Two sources discuss similar facts but apply different procedural settings. Record each citation, date, source text, and factual distinction in the research memo. Send open interpretation questions to counsel with the relevant excerpts and the search trail.",
     "intro": "This workflow starts with the authorized matter source, evidence reference and attorney instructions. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Record the research trail the attorney can review",
+        "description": "Confirm the issue, date range, instructed jurisdiction, approved databases, and the format for organizing sources. Tell the reviewer how missing or conflicting sources will be flagged."
+      },
       {
         "title": "Case Law and Statute Research",
         "description": "Confirm the authorized matter source, evidence reference and attorney instructions before starting. Record gaps in the worklist with a named reviewer."
@@ -392,6 +396,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized matter source, evidence reference and attorney instructions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What belongs in the research handoff?",
+        "answer": "The question assigned, search scope, checked sources and dates, relevant passages, and unresolved questions for attorney review."
       }
     ]
   },
@@ -435,9 +443,13 @@
     "title": "Attorney-Supervised Demand Packet Preparation",
     "group": "litigation",
     "existing": false,
-    "example": "Two medical expenses refer to the same visit. The assistant identifies possible duplication and sends it to counsel before the packet advances.",
+    "example": "Two medical expenses refer to the same visit. The assistant identifies possible duplication and sends it to counsel before the packet advances. A payment figure in the intake note differs from the supporting statement. Record both amounts and their sources and flag the draft assertion for counsel. Prepare the materials in the matter workspace so the attorney can verify the language and decide whether to send anything.",
     "intro": "This workflow starts with the authorized matter source, evidence reference and attorney instructions. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Prepare a source-backed draft for attorney review",
+        "description": "Use the matter index, supervising attorney's instructions, client-approved facts, and the firm's sample draft architecture. Identify the verified figures and facts that still lack documentation."
+      },
       {
         "title": "Demand letter drafting",
         "description": "Confirm the authorized matter source, evidence reference and attorney instructions before starting. Record gaps in the worklist with a named reviewer."
@@ -464,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authorized matter source, evidence reference and attorney instructions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should counsel receive with the draft?",
+        "answer": "The editable draft, source references for material statements, draft version, and a short list of unresolved facts or instructions requiring review."
       }
     ]
   },
@@ -759,9 +775,13 @@
     "title": "Legal Trust Account Reconciliation Support",
     "group": "corporate",
     "existing": false,
-    "example": "A deposit cannot be assigned to a matter with the available evidence. The assistant routes it to the authorized firm reviewer and preserves the receipt.",
+    "example": "A deposit cannot be assigned to a matter with the available evidence. The assistant routes it to the authorized firm reviewer and preserves the receipt. A bank entry matches a total in the ledger but lacks a matter identifier. Keep it flagged, compare the deposit evidence and statement date, and send the discrepancy with both references to the reviewer. Record the approved resolution and retain the audit trail.",
     "intro": "This workflow starts with the approved corporate record, matter scope and counsel review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Make reconciliation exceptions easy to trace",
+        "description": "Use the firm's bank statements, matter-level ledgers, approved accounting system, and documented reconciliation procedure. Identify the responsible accounting reviewer and attorney for trust account questions."
+      },
       {
         "title": "Trust account reconciliation",
         "description": "Confirm the approved corporate record, matter scope and counsel review owner before starting. Record gaps in the worklist with a named reviewer."
@@ -788,6 +808,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved corporate record, matter scope and counsel review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should the reviewer see during reconciliation?",
+        "answer": "A dated statement comparison, linked records by matter, open variances, and the person responsible for resolving each item before the firm closes the period."
       }
     ]
   },
