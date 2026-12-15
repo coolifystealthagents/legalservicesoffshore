@@ -24,7 +24,7 @@ Many legal service providers sell LPO work. They differ in size, tools, and focu
 
 #### QuisLex: a closer look
 
-QuisLex says it uses AI to guide its legal work. Its site lists managed review, contracts, M&A, and compliance work. It says it has over 1,000 full-time staff worldwide.
+Its site lists managed review, contracts, M&A, and compliance work. It says it uses AI to guide its legal work and has over 1,000 full-time staff worldwide.
 
 It also says Chambers ranked it Band 1 for 16 years in a row. The firm holds ISO 9001 and ISO 27001 marks.
 

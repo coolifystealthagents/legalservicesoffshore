@@ -29,14 +29,14 @@ export const december15BlogPosts = [
         "heading": "Top companies offering LPO services",
         "body": [
           "Many legal service providers sell LPO work. They differ in size, tools, and focus. Here are five well-known firms and what they say they do.",
-          "**QuisLex: a closer look.** QuisLex says it uses AI to guide its legal work. Its site lists managed review, contracts, M&A, and compliance work. It says it has over 1,000 full-time staff worldwide.",
+          "**QuisLex: a closer look.** Its site lists managed review, contracts, M&A, and compliance work. It says it uses AI to guide its legal work and has over 1,000 full-time staff worldwide.",
           "It also says Chambers ranked it Band 1 for 16 years in a row. The firm holds ISO 9001 and ISO 27001 marks.",
           "A firm with a large merger review could ask QuisLex about a managed review plan. Source: [quislex.com](https://www.quislex.com/).",
-          "**Integreon.** Integreon calls itself a global partner that uses tech to help firms and law teams. Its legal side covers contracts, file review, spend checks, staffing, and compliance help. Source: [integreon.com](https://www.integreon.com/).",
-          "**UnitedLex.** UnitedLex is now part of Repario. It uses tech to help with suits and probes, IP, legal ops, and incident response. Source: [unitedlex.com](https://www.unitedlex.com/).",
-          "**Elevate.** Elevate builds AI tools for law firms and legal teams. Its work covers contracts, compliance, discovery, file review, legal ops, and legal talent.",
+          "**Integreon** calls itself a global partner that uses tech to help firms and law teams. Its legal side covers contracts, file review, spend checks, staffing, and compliance help. Source: [integreon.com](https://www.integreon.com/).",
+          "**UnitedLex** is now part of Repario. It uses tech to help with suits and probes, IP, legal ops, and incident response. Source: [unitedlex.com](https://www.unitedlex.com/).",
+          "**Elevate** builds AI tools for law firms and legal teams. Its work covers contracts, compliance, discovery, file review, legal ops, and legal talent.",
           "Elevate says it ranked No. 5 on the LPO 11 list in 2026. Source: [elevate.law](https://www.elevate.law/).",
-          "**Consilio.** Consilio focuses on case data work. Its site lists review help, like privilege review, and data work for cases. Source: [consilio.com](https://www.consilio.com/).",
+          "**Consilio** focuses on case data work. Its site lists review help, like privilege review, and data work for cases. Source: [consilio.com](https://www.consilio.com/).",
           "These are examples, not a ranking. A big brand may not fit a small firm. Check the team that will do your work, not just the logo."
         ]
       },

@@ -266,6 +266,30 @@ function paragraphList(value: string | readonly string[]) {
   return value;
 }
 
+function renderSectionBody(value: string | readonly string[], keyPrefix: string): ReactNode[] {
+  const paragraphs = paragraphList(value);
+  const blocks: ReactNode[] = [];
+  let i = 0;
+  while (i < paragraphs.length) {
+    const paragraph = paragraphs[i];
+    if (paragraph.startsWith('- ')) {
+      const items: string[] = [];
+      let start = i;
+      while (i < paragraphs.length && paragraphs[i].startsWith('- ')) { items.push(paragraphs[i].slice(2)); i++; }
+      blocks.push(<ul key={`${keyPrefix}-ul-${start}`}>{items.map((item, idx) => <li key={idx}>{renderInline(item)}</li>)}</ul>);
+    } else if (/^\d+\.\s+/.test(paragraph)) {
+      const items: string[] = [];
+      let start = i;
+      while (i < paragraphs.length && /^\d+\.\s+/.test(paragraphs[i])) { items.push(paragraphs[i].replace(/^\d+\.\s+/, '')); i++; }
+      blocks.push(<ol key={`${keyPrefix}-ol-${start}`}>{items.map((item, idx) => <li key={idx}>{renderInline(item)}</li>)}</ol>);
+    } else {
+      blocks.push(<p key={`${keyPrefix}-${i}`}>{renderInline(paragraph)}</p>);
+      i++;
+    }
+  }
+  return blocks;
+}
+
 function renderInline(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   const pattern = /(\*\*[^*]+\*\*|\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g;
@@ -339,7 +363,7 @@ function StandardArticle({ post }: { post: (typeof blogPosts)[number] }) {
               {originalSections.map((section, sectionIndex) => <Fragment key={section.heading}>
                 <section>
                   <h2 id={section.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>{section.heading}</h2>
-                  {paragraphList((section as { body?: string | readonly string[] }).body ?? '').map((paragraph, index) => <p key={`${section.heading}-${index}`}>{renderInline(paragraph)}</p>)}
+                  {renderSectionBody((section as { body?: string | readonly string[] }).body ?? '', section.heading)}
                 </section>
                 {sectionIndex === 2 ? <StandardArticleBanner variant="middle" eyebrow="Review checkpoint" title="Keep preparation separate from judgment" body="Give the reviewer the source record, the prepared output, and every unresolved question before release." /> : null}
               </Fragment>)}

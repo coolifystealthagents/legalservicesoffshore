@@ -4343,10 +4343,10 @@ body > div {
 .article-sidebar .sidebar-cta { width: 100%; margin-top: 10px; }
 .article-sidebar {
   position: sticky;
-  top: 96px;
-  height: calc(100dvh - 118px);
-  min-height: calc(100dvh - 118px);
-  max-height: calc(100dvh - 118px);
+  top: 92px;
+  height: calc(100dvh - 104px);
+  min-height: calc(100dvh - 104px);
+  max-height: calc(100dvh - 104px);
   overflow-y: auto;
   box-sizing: border-box;
 }
@@ -4356,4 +4356,6 @@ body > div {
   .cf-article-head > .article-hero-image { grid-column: 1; grid-row: auto; margin-top: 4px; max-height: none; }
   .article-sidebar { position: static; height: auto; min-height: 0; max-height: none; overflow: visible; }
   .article-sidebar .sidebar-cta { width: auto; }
+  .article-sidebar .toc-desktop { display: none; }
+  .article-sidebar .toc-disclosure[open] > nav { max-height: none; overflow: visible; }
 }
