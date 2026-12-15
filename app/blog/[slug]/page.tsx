@@ -327,7 +327,7 @@ function StandardArticle({ post }: { post: (typeof blogPosts)[number] }) {
               <p className="eyebrow">{site.brand} blog</p>
               <h1>{post.title}</h1>
               <p className="lead">{post.excerpt}</p>
-              <div className="article-meta"><span>Source-backed planning guide</span><span>{post.minutes} minute read</span>{published ? <time dateTime={published}>Published {new Date(`${published}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time> : <span>Reviewed July 2026</span>}</div>
+              <div className="article-meta"><span>Source-backed planning guide</span><span>{post.minutes} minute read</span>{published ? <time dateTime={published}>{`Published ${new Date(`${published}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}`}</time> : <span>Reviewed July 2026</span>}</div>
             </div>
             <img className="article-hero-image" src={heroImage} alt={`${post.title} thumbnail`} width="1200" height="630" fetchPriority="high" />
           </header>
