@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { Footer, Header, PageHero } from '../../../components';
 import { blogPosts, site } from '../../../data';
 import { postsPerPage } from '../../../fleet-data';
-import { getCardImage } from '../../card-image';
+import { getBlogCardImage } from '../../blog-card-media';
 
 const formatDate = (date: string) =>
   new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
@@ -61,7 +61,7 @@ export default async function BlogPage({ params }: { params: Promise<{ page: str
                     data-reveal
                     style={{ '--cf-delay': `${(index % 3) * 60}ms` } as CSSProperties}
                   >
-                    <img src={getCardImage(index)} alt="" loading="lazy" />
+                    <img src={getBlogCardImage(post)} alt="" loading="lazy" />
                     <div className="cf-post-body">
                       <span className="cf-post-meta">{date ? formatDate(date) : `${post.minutes} minute guide`}</span>
                       <h3>{post.title.replace('Legal Services Offshore: ', '')}</h3>

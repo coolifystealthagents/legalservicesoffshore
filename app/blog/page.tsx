@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import { Footer, Header, PageHero } from '../components';
 import { blogPosts, site } from '../data';
 import { postsPerPage } from '../fleet-data';
-import { getCardImage } from './card-image';
+import { getBlogCardImage } from './blog-card-media';
 
 const formatDate = (date: string) =>
   new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
@@ -45,7 +45,7 @@ export default function Blog() {
             {featured ? (
               <a className="cf-feature" href={`/blog/${featured.slug}`} data-reveal>
                 <div className="cf-feature-media">
-                  <img src={getCardImage(0)} alt="" loading="eager" />
+                  <img src={getBlogCardImage(featured)} alt="" loading="eager" />
                 </div>
                 <div className="cf-feature-copy">
                   <span className="cf-post-meta">{featured.minutes} minute guide</span>
@@ -68,7 +68,7 @@ export default function Blog() {
                     data-reveal
                     style={{ '--cf-delay': `${(index % 3) * 60}ms` } as CSSProperties}
                   >
-                    <img src={getCardImage(index + 1)} alt="" loading="lazy" />
+                    <img src={getBlogCardImage(post)} alt="" loading="lazy" />
                     <div className="cf-post-body">
                       <span className="cf-post-meta">{date ? formatDate(date) : `${post.minutes} minute guide`}</span>
                       <h3>{post.title.replace('Legal Services Offshore: ', '')}</h3>

@@ -106,8 +106,10 @@ export const serviceDetails = {
 
 
 
-type LegalBlogPost = { slug: string; title: string; excerpt: string; minutes: number; socialImage?: string; featuredImage?: string; sections?: readonly { heading: string; body: string | readonly string[] }[]; sources?: readonly { name: string; url: string; note?: string }[] };
-export const blogPosts: LegalBlogPost[] = [];
+import { december15BlogPosts } from './blog/blog-2026-12-15';
+
+type LegalBlogPost = { slug: string; title: string; seoTitle?: string; excerpt: string; minutes: number; socialImage?: string; featuredImage?: string; sections?: readonly { heading: string; body: string | readonly string[] }[]; sources?: readonly { name: string; url: string; note?: string }[] };
+export const blogPosts: LegalBlogPost[] = [...december15BlogPosts] as unknown as LegalBlogPost[];
 
 
 

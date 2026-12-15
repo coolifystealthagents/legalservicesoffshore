@@ -1,0 +1,30 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/legal-process-outsourcing.before.md",
+  "before_sha256": "39c1f4d4fd2a598f99197bf7c14dbcb27dfca78e60618b4ae0494040ae4498b3",
+  "audit_path": "publishing/humanizer/legal-process-outsourcing.audit.md",
+  "final_sha256": "1f68ef3c5d4924da6c3e6e6e2e7e5e03b0f26398a1ee76530198bf7470f5f5b9",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Legal Process Outsourcing",
+    "What is legal process outsourcing (LPO)?",
+    "Top companies offering LPO services",
+    "QuisLex: a closer look",
+    "Integreon",
+    "UnitedLex",
+    "Elevate",
+    "Consilio",
+    "Advantages of using LPO for law firms",
+    "Common legal processes outsourced",
+    "Risks and challenges in LPO",
+    "How to choose an LPO provider"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

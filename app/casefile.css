@@ -4303,3 +4303,57 @@ body > div {
     display: none;
   }
 }
+
+
+/* 2026-12-15 owner article layout: split hero, full-height sticky rail, CTA buttons */
+.cf-article-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
+  gap: 32px;
+  align-items: start;
+}
+.cf-article-head > .cf-article-copy { min-width: 0; }
+.cf-article-head > .article-hero-image {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  max-height: 440px;
+  height: auto;
+  margin: 0;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+}
+.article-rotation-banner .btn,
+.article-sidebar .sidebar-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 20px;
+  border: 1px solid var(--cf-rust);
+  background: var(--cf-rust);
+  color: #fff;
+  font-family: var(--cf-body);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  border-radius: 2px;
+}
+.article-sidebar .sidebar-cta { width: 100%; margin-top: 10px; }
+.article-sidebar {
+  position: sticky;
+  top: 96px;
+  height: calc(100dvh - 118px);
+  min-height: calc(100dvh - 118px);
+  max-height: calc(100dvh - 118px);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+.article-sidebar nav { overflow: visible; max-height: none; }
+@media (max-width: 1023px) {
+  .cf-article-head { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+  .cf-article-head > .article-hero-image { grid-column: 1; grid-row: auto; margin-top: 4px; max-height: none; }
+  .article-sidebar { position: static; height: auto; min-height: 0; max-height: none; overflow: visible; }
+  .article-sidebar .sidebar-cta { width: auto; }
+}

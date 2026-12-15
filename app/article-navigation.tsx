@@ -11,7 +11,7 @@ export function ArticleNavigator({ items = [], related = [], serviceHref = '/ser
     const root = document.querySelector<HTMLElement>('[data-article-body="true"]');
     if (!root) return;
     const seen = new Map<string, number>();
-    const list = [...root.querySelectorAll<HTMLElement>('h2,h3')].filter(h => !h.closest('[data-article-sidebar]')).map((heading) => {
+    const list = [...root.querySelectorAll<HTMLElement>('h2,h3')].filter(h => !h.closest('[data-article-sidebar]') && !h.closest('[data-toc-ignore]')).map((heading) => {
       let id = heading.id || (heading.textContent || 'section').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const count = seen.get(id) || 0;
       seen.set(id, count + 1);
@@ -43,7 +43,7 @@ export function ArticleNavigator({ items = [], related = [], serviceHref = '/ser
       </nav>
     </details>
     <section className="sidebar-module"><h2>Publisher</h2><p><strong>Legal Services Offshore</strong><br />Powered by StealthAgents</p><p>Operational guidance for supervised Philippines-based legal support.</p></section>
-    <section className="sidebar-module"><h2>Related support</h2><a href={serviceHref}>Explore the relevant service</a><a href="/contact-us">Discuss a controlled workflow</a></section>
+    <section className="sidebar-module"><h2>Related support</h2><a href={serviceHref}>Explore the relevant service</a><a className="btn sidebar-cta" href="/contact-us">Discuss a controlled workflow</a></section>
     {related.length ? <section className="sidebar-module"><h2>Related reading</h2>{related.slice(0,3).map(item => <a href={item.href} key={item.href}>{item.label}</a>)}</section> : null}
   </aside>;
 }

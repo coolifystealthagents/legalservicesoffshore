@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Fragment, type ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { Footer, Header, CTA, JsonLd } from '../../components';
 import { blogPosts, site } from '../../data';
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const url = `${base}/blog/${post.slug}`;
   const socialImage = 'socialImage' in post ? `${base}${post.socialImage}` : undefined;
   return {
-    title: post.title,
+    title: ('seoTitle' in post && typeof post.seoTitle === 'string') ? post.seoTitle : post.title,
     description: post.excerpt,
     alternates: { canonical: url },
     openGraph: { title: post.title, description: post.excerpt, url, type: 'article', ...('featuredImage' in post ? { images: [{ url: `${base}${post.featuredImage}` }] } : {}) },
@@ -265,11 +266,41 @@ function paragraphList(value: string | readonly string[]) {
   return value;
 }
 
+function renderInline(text: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  const pattern = /(\*\*[^*]+\*\*|\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  let key = 0;
+  while ((match = pattern.exec(text))) {
+    if (match.index > last) nodes.push(text.slice(last, match.index));
+    const token = match[0];
+    if (token.startsWith('**')) {
+      nodes.push(<strong key={key++}>{token.slice(2, -2)}</strong>);
+    } else {
+      const link = /^\[([^\]]+)\]\((.+)\)$/.exec(token);
+      if (link) nodes.push(<a key={key++} href={link[2]}>{link[1]}</a>);
+      else nodes.push(token);
+    }
+    last = match.index + token.length;
+  }
+  if (last < text.length) nodes.push(text.slice(last));
+  return nodes;
+}
+
+function StandardArticleBanner({ variant, eyebrow, title, body }: { variant: 'top' | 'middle' | 'bottom'; eyebrow: string; title: string; body: string }) {
+  return <aside className={`article-rotation-banner article-rotation-banner-${variant}`} data-article-banner='true'>
+    <p className='eyebrow'>{eyebrow}</p>
+    <h2>{title}</h2>
+    <p>{body}</p>
+    <a className='btn owner-sheet-banner-button article-cta-button' data-banner-cta='true' href='/contact-us'>Contact Us</a>
+  </aside>;
+}
+
 function StandardArticle({ post }: { post: (typeof blogPosts)[number] }) {
-  const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3);
-  const fallbackImages = ['/aug19-heroes/legal-support-source-of-truth-map.webp','/aug19-heroes/legal-support-change-control-record.webp','/aug23-heroes/document-version-ledgers.png','/aug23-heroes/client-update-digests.png','/sep3-heroes/legal-mail-service-proof-packet.png'];
-  const heroImage = getArticleImage(post.slug, post.title);
   const sourceUrl = 'https://www.americanbar.org/groups/law_practice/resources/law-practice-today/2023/january/outsourcing-legal-work/';
+  const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3);
+  const heroImage = ('featuredImage' in post && typeof post.featuredImage === 'string') ? post.featuredImage : getArticleImage(post.slug, post.title);
   const published = (post as { published?: string }).published;
   const modified = (post as { modified?: string }).modified ?? published;
   const articleSchema = {
@@ -292,27 +323,35 @@ function StandardArticle({ post }: { post: (typeof blogPosts)[number] }) {
       <main id="main-content" tabIndex={-1}>
         <article className="section" data-article-body="true"><div className="container article-shell">
           <header className="cf-article-head">
-            <p className="eyebrow">{site.brand} blog</p>
-            <h1>{post.title}</h1>
-            <p className="lead">{post.excerpt}</p>
-            <div className="article-meta"><span>Source-backed planning guide</span><span>{post.minutes} minute read</span>{published ? <time dateTime={published}>Published {new Date(`${published}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time> : <span>Reviewed July 2026</span>}</div>
-            <img className="article-hero-image" src={heroImage} alt={`${post.title} editorial illustration`} width="1536" height="1024" fetchPriority="high" />
+            <div className="cf-article-copy">
+              <p className="eyebrow">{site.brand} blog</p>
+              <h1>{post.title}</h1>
+              <p className="lead">{post.excerpt}</p>
+              <div className="article-meta"><span>Source-backed planning guide</span><span>{post.minutes} minute read</span>{published ? <time dateTime={published}>Published {new Date(`${published}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time> : <span>Reviewed July 2026</span>}</div>
+            </div>
+            <img className="article-hero-image" src={heroImage} alt={`${post.title} thumbnail`} width="1200" height="630" fetchPriority="high" />
           </header>
           <JsonLd data={articleSchema} />
           <div className='blog-standards-strip' aria-label='Article standards'><span>Defined workflow</span><span>Attorney review gates</span><span>Practical escalation</span></div>
-          <aside className='article-rotation-banner article-rotation-banner-top' data-article-banner='true'><p className='eyebrow'>Role planning checkpoint</p><h2>Turn this guide into a clear role brief</h2><p>Share the work queue, tools, review owner, and approval limits before adding outside support.</p><a className='btn' href='/contact-us'>Contact Us</a></aside>
           <div className="article-layout"><div className="article-main article-continuous">
+            <StandardArticleBanner variant="top" eyebrow="Role planning checkpoint" title="Turn this guide into a clear role brief" body="Share the work queue, tools, review owner, and approval limits before adding outside support." />
             {originalSections ? <>
-              {originalSections.map((section) => <section key={section.heading}><h2 id={section.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>{section.heading}</h2>{paragraphList((section as { body?: string | readonly string[] }).body ?? '').map((paragraph, index) => <p key={`${section.heading}-${index}`}>{paragraph}</p>)}</section>)}
+              {originalSections.map((section, sectionIndex) => <Fragment key={section.heading}>
+                <section>
+                  <h2 id={section.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>{section.heading}</h2>
+                  {paragraphList((section as { body?: string | readonly string[] }).body ?? '').map((paragraph, index) => <p key={`${section.heading}-${index}`}>{renderInline(paragraph)}</p>)}
+                </section>
+                {sectionIndex === 2 ? <StandardArticleBanner variant="middle" eyebrow="Review checkpoint" title="Keep preparation separate from judgment" body="Give the reviewer the source record, the prepared output, and every unresolved question before release." /> : null}
+              </Fragment>)}
               {contextualService ? <p data-contextual-service-link="true">{contextualService.copy} <a href={`/services/${contextualService.slug}`}>{contextualService.label}</a>.</p> : null}
-              {sources ? <section className="sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ol>{sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a><p>{source.note}</p></li>)}</ol></section> : null}
-              <section aria-labelledby="related-articles"><h2 id="related-articles">Related articles</h2><ul>{related.map((item) => <li key={item.slug}><a href={`/blog/${item.slug}`}>{item.title}</a></li>)}</ul></section>
-              <aside className='article-rotation-banner article-rotation-banner-middle' data-article-banner='true'><p className='eyebrow'>Review checkpoint</p><h2>Keep preparation separate from judgment</h2><p>Give the reviewer the source record, the prepared output, and every unresolved question before release.</p><a className='btn' href='/contact-us'>Contact Us</a></aside>
+              {sources ? <section className="sources" aria-labelledby="sources" data-toc-ignore="true"><h2 id="sources">Sources</h2><ol>{sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a><p>{source.note}</p></li>)}</ol></section> : null}
+              {related.length ? <section aria-labelledby="related-articles" data-toc-ignore="true"><h2 id="related-articles">Related articles</h2><ul>{related.map((item) => <li key={item.slug}><a href={`/blog/${item.slug}`}>{item.title}</a></li>)}</ul></section> : null}
+              <StandardArticleBanner variant="bottom" eyebrow="Next step" title="Map one supervised workflow before you commit" body="Start with a small, reviewed lane and clear stop rules for legal judgment." />
             </> : <>
             <h2>The useful starting point</h2>
             <p>Begin with one repeatable support lane, a named reviewer, and a written definition of done. The worker can prepare facts, organize approved information, and flag gaps. The firm keeps legal advice, strategy, filings, settlement choices, and final client-facing decisions.</p>
             <p>For this topic, write down the source inputs, expected output, systems used, response window, and stop rule. The <a href={sourceUrl} target="_blank" rel="noopener noreferrer">American Bar Association guidance on outsourcing legal work</a> is a useful reminder that the firm remains responsible for supervision, confidentiality, and client interests.</p>
-            <aside className='article-rotation-banner article-rotation-banner-middle' data-article-banner='true'><p className='eyebrow'>Midpoint planning check</p><h2>Keep the control point visible</h2><p>Use one task lane, one reviewer, and one quality check so the firm can see where preparation ends and judgment begins.</p><a className='btn' href='/contact-us'>Contact Us</a></aside>
+            <aside className='article-rotation-banner article-rotation-banner-middle' data-article-banner='true'><p className='eyebrow'>Midpoint planning check</p><h2>Keep the control point visible</h2><p>Use one task lane, one reviewer, and one quality check so the firm can see where preparation ends and judgment begins.</p><a className='btn owner-sheet-banner-button article-cta-button' data-banner-cta='true' href='/contact-us'>Contact Us</a></aside>
             <h2>Build the workflow around four checks</h2>
             <ol>
               <li><strong>Receive:</strong> accept only approved requests with the matter, source files, owner, and due date identified.</li>
@@ -323,9 +362,8 @@ function StandardArticle({ post }: { post: (typeof blogPosts)[number] }) {
             <h2>Set a measurable first week</h2>
             <p>Start with redacted examples, named accounts, and a small live sample. Review accuracy, missing details, turnaround, escalation quality, and access discipline each day. Add work only when the existing lane is steady and the manager can still review exceptions promptly.</p>
             <p>A practical stop rule is simple: pause when the request needs legal judgment, broader access, a new recipient, or a changed promise to a client. Escalation is part of a good support workflow, not a failure.</p>
-            <h2>Related articles</h2>
-            <ul>{related.map((item) => <li key={item.slug}><a href={`/blog/${item.slug}`}>{item.title}</a></li>)}</ul>
-            <section className="sources" aria-labelledby="sources"><h2 id="sources">Source</h2><ol><li><a href={sourceUrl} target="_blank" rel="noopener noreferrer">American Bar Association, outsourcing legal work guidance</a><p>Used for supervision, confidentiality, and responsibility boundaries in this planning guide.</p></li></ol></section>
+            {related.length ? <section aria-labelledby="related-articles" data-toc-ignore="true"><h2 id="related-articles">Related articles</h2><ul>{related.map((item) => <li key={item.slug}><a href={`/blog/${item.slug}`}>{item.title}</a></li>)}</ul></section> : null}
+            <section className="sources" aria-labelledby="sources" data-toc-ignore="true"><h2 id="sources">Source</h2><ol><li><a href={sourceUrl} target="_blank" rel="noopener noreferrer">American Bar Association, outsourcing legal work guidance</a><p>Used for supervision, confidentiality, and responsibility boundaries in this planning guide.</p></li></ol></section>
             </>}
           </div><ArticleNavigator items={initialToc} related={related.map(item=>({href:`/blog/${item.slug}`,label:item.title}))} serviceHref={contextualService ? `/services/${contextualService.slug}` : '/services/legal-research-support'} /></div>
         </div></article>

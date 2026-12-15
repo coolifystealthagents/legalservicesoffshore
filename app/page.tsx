@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import { blogPosts, services, site, staffingProcess } from './data';
 import { fleetServices } from './fleet-data';
 import { Footer, Header, JsonLd, Marquee, ReviewRail, SectionHead } from './components';
-import { getCardImage } from './blog/card-image';
+import { getBlogCardImage } from './blog/blog-card-media';
 
 const marqueeItems = [
   'Client intake',
@@ -327,7 +327,7 @@ export default function Home() {
                   data-reveal
                   style={{ '--cf-delay': `${index * 70}ms` } as CSSProperties}
                 >
-                  <img src={getCardImage(index)} alt="" loading="lazy" />
+                  <img src={getBlogCardImage(post)} alt="" loading="lazy" />
                   <div className="cf-post-body">
                     <span className="cf-post-meta">{post.minutes} minute guide</span>
                     <h3>{post.title.replace('Legal Services Offshore: ', '')}</h3>
