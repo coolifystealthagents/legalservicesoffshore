@@ -85,7 +85,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an urgent deadline or request for advice that needs an attorney, keep the item open. Send the original records and the decision needed to the legal intake lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake managers handling calls across an existing practice-area queue. Start with the approved greeting, required contact fields, office hours, and a backup owner for urgent issues.",
+      "inputs": [
+        "Approved call script, callback policy, and escalation roster",
+        "Intake fields and rules for caller identity and permissions"
+      ],
+      "checks": [
+        "Check that transferred messages include the source time, contact route, and named owner.",
+        "Keep unanswered callbacks and script exceptions visible until the intake owner acknowledges them."
+      ],
+      "scenario": {
+        "title": "An after-hours caller describes an issue outside the approved script",
+        "text": "Capture the caller’s contact preference and exact request in the approved intake system. Apply the written escalation trigger and send the record to the designated owner without advising the caller. Leave the callback status open until the firm acknowledges it."
+      },
+      "related": [
+        "legal-intake-support",
+        "consultation-scheduling"
+      ]
+    }
   },
   "bilingual-spanish-legal-intake": {
     "title": "Bilingual English-Spanish Legal Intake",
@@ -129,7 +148,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a question requiring legal advice or an interpreter qualified for a proceeding, keep the item open. Send the original records and the decision needed to the responsible intake attorney or coordinator, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake teams that receive inquiries in English and Spanish and need consistent source notes. Agree on which scripts may be used and who reviews unfamiliar wording or untranslated material.",
+      "inputs": [
+        "Approved English and Spanish intake scripts and language preference fields",
+        "Secure intake workspace and reviewer roster for language exceptions"
+      ],
+      "checks": [
+        "Record the caller’s preferred language and preserve the original wording for unclear points.",
+        "Compare required fields across both versions before sending the intake packet for review."
+      ],
+      "scenario": {
+        "title": "A caller gives party names in Spanish with an unfamiliar spelling",
+        "text": "Record the names as supplied and ask the caller to confirm the spelling through the approved script. Preserve the original wording beside any administrative summary. Send the unresolved question to the bilingual intake reviewer before the file advances to attorney review."
+      },
+      "related": [
+        "legal-intake-support",
+        "legal-document-translation-services"
+      ]
+    }
   },
   "personal-injury-intake": {
     "title": "Practice-Area Intake for Personal Injury, Family Law and Immigration",
@@ -173,7 +211,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a reported time-sensitive issue or question about case value, keep the item open. Send the original records and the decision needed to the intake attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Personal injury teams collecting factual details before their legal review. Scope the intake to the approved incident questionnaire, authorized contact methods, and an assigned reviewer.",
+      "inputs": [
+        "Approved incident intake form and instructions for sensitive records",
+        "Firm criteria for escalation and named reviewers for each intake queue"
+      ],
+      "checks": [
+        "Distinguish the caller’s account from details verified against records supplied to the firm.",
+        "Capture missing fields and the timestamp of each handoff without evaluating the merits of a claim."
+      ],
+      "scenario": {
+        "title": "A caller reports an incident but cannot confirm the date",
+        "text": "Record the date as unconfirmed and capture the source of any approximate information. Ask for only the clarification authorized by the intake script. Route the summary and missing-date flag to the designated reviewer so the reviewer can decide the next step."
+      },
+      "related": [
+        "personal-injury-paralegal-services",
+        "legal-intake-support"
+      ]
+    }
   },
   "retainer-agreement-follow-up": {
     "title": "Retainer Agreement Follow-Up",
@@ -217,7 +274,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request to change engagement scope, terms, or rates, keep the item open. Send the original records and the decision needed to the responsible attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake teams tracking firm-approved agreement packets after a consultation. Establish who can authorize changes, which signing route is permitted, and how receipt evidence is saved.",
+      "inputs": [
+        "Approved agreement version, signer details, and authorized signing workflow",
+        "Written reminder schedule, stop conditions, and reviewer contact"
+      ],
+      "checks": [
+        "Match the envelope and recipient details to the version approved for that matter.",
+        "Record received signatures and unresolved questions separately from the firm’s acceptance decision."
+      ],
+      "scenario": {
+        "title": "A signer receives an older packet after the firm approves a revision",
+        "text": "Cross-check the envelope references and capture which version each contains. Alert the intake lead before another reminder is issued. Record any authorized correction, the new envelope reference, and the confirmed state of the earlier packet in the status register."
+      },
+      "related": [
+        "intake-form-completion",
+        "consultation-scheduling"
+      ]
+    }
   },
   "intake-form-completion": {
     "title": "Legal Intake Form Completion and CRM Data Entry",
@@ -261,7 +337,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a missing detail that may affect scope or conflict review, keep the item open. Send the original records and the decision needed to the intake attorney or coordinator, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake teams checking submissions for completeness before opening a matter review. Use the approved field checklist and a secure place for records that require clarification.",
+      "inputs": [
+        "Approved questionnaire and required-field checklist by inquiry type",
+        "Original submission, consent flags, and designated CRM reviewer"
+      ],
+      "checks": [
+        "Retain the intake source and mark missing information explicitly rather than inserting assumptions.",
+        "Check that sensitive attachments stay in the approved workspace and use references in the handoff."
+      ],
+      "scenario": {
+        "title": "A submitted form lists two different names for the same party",
+        "text": "Keep both source entries visible and flag the discrepancy without merging records. Prepare a short clarification request using the firm’s approved language. Once the intake reviewer confirms the correction, link the decision and the original submission to the case intake record."
+      },
+      "related": [
+        "legal-intake-support",
+        "lead-screening"
+      ]
+    }
   },
   "intake-analytics-reporting": {
     "title": "Intake Analytics and Conversion Logging",
@@ -305,7 +400,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an apparent spike caused by duplicate records or a new status definition, keep the item open. Send the original records and the decision needed to the intake operations reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake leaders reviewing how inquiries move from contact to consultation or review. Define the reporting period, stage labels, and duplicate rules with the owner before building the report.",
+      "inputs": [
+        "Dated CRM export with channel, status, and inquiry IDs",
+        "Signed-off metric definitions and authorized duplicate-handling rules"
+      ],
+      "checks": [
+        "Compare aggregate counts to the dated source and label records without a verified channel.",
+        "Keep status changes that occurred after the cutoff visible as later activity."
+      ],
+      "scenario": {
+        "title": "A web inquiry also appears in the call queue on the same day",
+        "text": "Flag the possible duplicate with both record IDs and the date sequence. Preserve separate channel activity while the owner decides how the inquiry count should be reported. Document the approved treatment in the report notes so the next reporting period follows the same rule."
+      },
+      "related": [
+        "lead-screening",
+        "reporting-and-qa"
+      ]
+    }
   },
   "litigation-document-review": {
     "title": "Litigation Document Coding Services",
@@ -393,7 +507,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a conflicting date or document affecting a filing, keep the item open. Send the original records and the decision needed to the responsible attorney or litigation coordinator, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Litigation teams coordinating exhibits, review tasks, and factual status across a supervised matter. Start with one approved file set and define who can accept each task.",
+      "inputs": [
+        "Attorney-approved exhibit list and matter work plan",
+        "Source repository, naming rules, and escalation instructions for sensitive material"
+      ],
+      "checks": [
+        "Match each exhibit entry to its source version and record any mismatch before attorney review.",
+        "Separate checkpoint dates from dates the firm has confirmed are controlling."
+      ],
+      "scenario": {
+        "title": "A prepared exhibit index points to an older copy of an attachment",
+        "text": "Freeze the index entry for review and document both file references and dates. Ask the litigation owner which version belongs in the packet before making a change. Record the authorized version and keep the prior reference visible in the handoff notes."
+      },
+      "related": [
+        "litigation-document-review",
+        "case-file-management"
+      ]
+    }
   },
   "contract-administration": {
     "title": "Contract Administration & Management Services",
@@ -525,7 +658,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a file carrying unexpected sensitivity or unclear completeness, keep the item open. Send the original records and the decision needed to the supervising legal or transaction owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Transaction teams managing document requests and review queues in an approved workspace. Set the request list, version convention, and authorized reviewers before collecting materials.",
+      "inputs": [
+        "Counsel-approved request list with identifiers and access permissions",
+        "Dated data-room inventory, version rules, and owner roster"
+      ],
+      "checks": [
+        "Link each response to its request and record partial responses as incomplete.",
+        "Verify that the review index shows the date and source for the latest accepted version."
+      ],
+      "scenario": {
+        "title": "A revised schedule arrives after a reviewer reads the original",
+        "text": "Mark the earlier and newer versions and identify the affected request without combining their contents. Notify the transaction reviewer through the approved queue. Record which version the reviewer accepts and keep any open question about completeness separate from the administrative status."
+      },
+      "related": [
+        "real-estate-legal-support",
+        "contract-administration"
+      ]
+    }
   },
   "demand-letter-drafting-support": {
     "title": "Attorney-Supervised Demand Packet Preparation",
@@ -569,7 +721,26 @@
         "question": "What should counsel receive with the draft?",
         "answer": "The editable draft, source references for material statements, draft version, and a short list of unresolved facts or instructions requiring review."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Attorney-led teams assembling factual materials and a draft from an approved template. Use only instructions and source records supplied or accepted by counsel for the matter.",
+      "inputs": [
+        "Attorney-approved drafting template and factual chronology",
+        "Authorized supporting records and worksheet instructions for claimed amounts"
+      ],
+      "checks": [
+        "Trace each factual assertion and worksheet entry to a source reference for attorney review.",
+        "Distinguish proposed text and open evidence gaps from language approved for use."
+      ],
+      "scenario": {
+        "title": "Two source records show different amounts for the same item",
+        "text": "Prepare a side-by-side entry identifying both records and the dates they were received. Keep the amount unresolved in the draft worksheet and send the discrepancy to counsel. Update the draft only when the reviewer confirms the treatment and retain the source trail in the review packet."
+      },
+      "related": [
+        "personal-injury-paralegal-services",
+        "litigation-support-outsourcing"
+      ]
+    }
   },
   "case-file-management": {
     "title": "Case Management and Deadline Tracking Support",
@@ -657,7 +828,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a scan with unreadable text or confidentiality restrictions, keep the item open. Send the original records and the decision needed to the authorized records reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Records teams creating searchable copies while preserving the supplied source files. Agree on languages, access, and the sample checks before running a batch.",
+      "inputs": [
+        "Source file manifest, authorized OCR destination, and access permissions",
+        "Indexing fields and sample criteria for checking legibility and searchability"
+      ],
+      "checks": [
+        "Reconcile file and page counts against the source manifest after processing.",
+        "Flag pages with low confidence, handwriting, or missing text for the designated reviewer."
+      ],
+      "scenario": {
+        "title": "A faint scan produces text that omits part of a reference number",
+        "text": "Keep the original scan and mark the page as an OCR exception. Record the searchable copy’s file ID and identify the affected field. Ask the reviewer whether to request a clearer copy or annotate the indexing record before handoff, while preserving the original page."
+      },
+      "related": [
+        "closed-matter-file-digitization",
+        "chain-of-custody-document-scanning"
+      ]
+    }
   },
   "chain-of-custody-document-scanning": {
     "title": "Documented Chain-of-Custody Document Digitization",
@@ -701,7 +891,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unexplained change in page count or custody gap, keep the item open. Send the original records and the decision needed to the authorized evidence custodian, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Firms digitizing records for which custody and handling must be documented. Follow the firm’s approved protocol for transfers, scan preparation, and discrepancies.",
+      "inputs": [
+        "Custody instructions with authorized people and transfer checkpoints",
+        "Source identifiers, intake manifest, and approved scanning destination"
+      ],
+      "checks": [
+        "Match the scan ID to the source and compare expected and actual page counts.",
+        "Record each accepted transfer with its date, sender, recipient, and exception notes."
+      ],
+      "scenario": {
+        "title": "A batch arrives with a container identifier absent from the manifest",
+        "text": "Isolate the discrepancy under the approved process and record the received identifiers and time. Notify the custody owner before scanning the affected items. Preserve the original manifest and add the owner’s documented reconciliation to the same transfer record."
+      },
+      "related": [
+        "original-evidentiary-document-handling",
+        "ocr-searchable-legal-documents"
+      ]
+    }
   },
   "original-evidentiary-document-handling": {
     "title": "Secure Handling of Original and Evidentiary Documents",
@@ -745,7 +954,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unexpected condition change or unexplained custody gap, keep the item open. Send the original records and the decision needed to the authorized document custodian, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Matter teams tracking physical originals in restricted custody. Confirm the responsible custodian, approved location references, and procedures for access and release.",
+      "inputs": [
+        "Original item inventory and firm-approved custody and access protocol",
+        "Authorized custodian roster and the transfer or checkout record"
+      ],
+      "checks": [
+        "Tie each location or access change to a confirmed custodian and time.",
+        "Keep unresolved discrepancies visible without relabeling or relocating originals outside the approved process."
+      ],
+      "scenario": {
+        "title": "A requested original appears checked out in the location register",
+        "text": "Preserve the checkout entry and confirm the last documented custodian. Notify the matter owner and record the retrieval request before any substitute is used. Update the inventory only after an authorized transfer is confirmed, and link the supporting record for later review."
+      },
+      "related": [
+        "chain-of-custody-document-scanning",
+        "case-file-management"
+      ]
+    }
   },
   "closed-matter-file-digitization": {
     "title": "Closed-Matter Storage and Legacy File Digitization",
@@ -789,7 +1017,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unidentified original or missing page in an archival record, keep the item open. Send the original records and the decision needed to the authorized archive custodian, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Records teams digitizing closed matters in batches. Define which files can enter the queue and who approves access, retention flags, and exceptions.",
+      "inputs": [
+        "Approved closed-matter list, file classification, and retention instructions",
+        "Digitization checklist, storage permissions, and record-owner roster"
+      ],
+      "checks": [
+        "Reconcile each processed folder to the approved matter and batch inventory.",
+        "Record any hold or exception without treating digitization as permission to dispose of an original."
+      ],
+      "scenario": {
+        "title": "A closed folder contains an unclassified item with a hold marker",
+        "text": "Capture the folder and item identifiers and route the hold question to the records owner before processing it. Keep the rest of the authorized batch in a traceable worklist. Record the reviewer’s instructions beside the exception before the item moves or is copied."
+      },
+      "related": [
+        "ocr-searchable-legal-documents",
+        "case-file-management"
+      ]
+    }
   },
   "e-discovery-support": {
     "title": "E-Discovery Support Services",
@@ -921,7 +1168,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a gap or conflict in treatment or incident records, keep the item open. Send the original records and the decision needed to the supervising attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Attorney-supervised teams preparing an organized personal injury case record. Agree on evidence categories, permissions, and the person who can accept each handoff.",
+      "inputs": [
+        "Attorney-approved evidence checklist and source folders",
+        "Matter chronology fields, confidentiality instructions, and reviewer roster"
+      ],
+      "checks": [
+        "Link each chronology entry to the supplied record and flag uncertain dates.",
+        "Separate requested, received, and attorney-reviewed records in the index."
+      ],
+      "scenario": {
+        "title": "A newly received record refers to an incident date that differs from intake",
+        "text": "Add the record to the evidence index with its source and receipt date. Show the two dates as a discrepancy rather than correcting the chronology from assumption. Route the issue to the attorney reviewer and keep the decision with the chronology when it is supplied."
+      },
+      "related": [
+        "personal-injury-intake",
+        "demand-letter-drafting-support"
+      ]
+    }
   },
   "legal-bookkeeping-iolta": {
     "title": "Legal Trust Account Reconciliation Support",
@@ -965,7 +1231,26 @@
         "question": "What should the reviewer see during reconciliation?",
         "answer": "A dated statement comparison, linked records by matter, open variances, and the person responsible for resolving each item before the firm closes the period."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Authorized firm accounting teams preparing reconciliation workpapers under written instructions. Agree on the statements, ledgers, period, and reviewer before handling any records.",
+      "inputs": [
+        "Authorized bank statement, trust ledger exports, and agreed cutoff",
+        "Accounting owner’s reconciliation procedures and prior open-item list"
+      ],
+      "checks": [
+        "Trace a sampled amount through its statement reference and the appropriate matter ledger.",
+        "Keep unmatched items open with the evidence and review owner instead of adjusting a balance."
+      ],
+      "scenario": {
+        "title": "A bank entry is visible but has no matching matter reference",
+        "text": "Record the bank reference and amount in the discrepancy register and identify the ledger records searched. Send the item to the authorized accounting reviewer for allocation or follow-up. Keep the unresolved amount visible in the reconciliation packet until the reviewer supplies documented treatment."
+      },
+      "related": [
+        "billing-and-time-entry-support",
+        "offshore-legal-billing-audit"
+      ]
+    }
   },
   "draft-case-status-reports": {
     "title": "Draft Case Status Reports Service for Law Firms",
@@ -1009,7 +1294,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a status statement that requires legal analysis or client commitment, keep the item open. Send the original records and the decision needed to the supervising attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Matter teams drafting a status update for internal review. Use a fixed reporting cutoff and confirm which exported fields or source notes the reviewer accepts.",
+      "inputs": [
+        "Current status template and authorized matter task or event records",
+        "Reporting cutoff, approved audience, and matter reviewer"
+      ],
+      "checks": [
+        "Give each pending issue a traceable source, next action, and accountable owner.",
+        "Reconcile any conflicting states with the reviewer before labeling an item complete."
+      ],
+      "scenario": {
+        "title": "A task is marked done but its approval record is unavailable",
+        "text": "Record the task system status and the missing acceptance evidence separately. Ask the matter owner to confirm whether further work is needed. Include the pending question and the next follow-up date in the draft so the reviewer can resolve it before distribution."
+      },
+      "related": [
+        "monthly-portfolio-case-status-updates",
+        "reporting-and-qa"
+      ]
+    }
   },
   "monthly-portfolio-case-status-updates": {
     "title": "Recurring Monthly Case Report Updates for Law Firm Portfolios",
@@ -1053,7 +1357,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a material change that lacks counsel confirmation, keep the item open. Send the original records and the decision needed to the portfolio attorney or case manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Legal operations teams combining approved matter updates across a portfolio. Agree on reporting dates, access boundaries, and how matter owners approve their entries.",
+      "inputs": [
+        "In-scope matter roster and reporting template with approved fields",
+        "Matter-level updates, review ownership, and prior-month carryovers"
+      ],
+      "checks": [
+        "Tie each summarized change to the underlying matter report and cutoff.",
+        "Distinguish new issues, carried items, and entries awaiting attorney sign-off."
+      ],
+      "scenario": {
+        "title": "One matter owner submits a revision after the monthly cutoff",
+        "text": "Record the original submission and the requested change with timestamps. Ask the reporting owner whether the change belongs in a revised report or the following cycle. Preserve the approved decision and annotate the affected entry so readers can trace the sequence."
+      },
+      "related": [
+        "draft-case-status-reports",
+        "case-task-reminder-and-deadline-tracking-reports"
+      ]
+    }
   },
   "case-task-reminder-and-deadline-tracking-reports": {
     "title": "Status Reports as Task Reminder and Case Tracking Tool",
@@ -1097,7 +1420,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a date changed without confirmed authorization, keep the item open. Send the original records and the decision needed to the designated matter attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Case coordinators reporting on assigned tasks and administrative reminders. Start with approved dates and the person responsible for confirming changes to controlling deadlines.",
+      "inputs": [
+        "Attorney-confirmed date record and current task-owner list",
+        "Reminder cadence, authorized channels, and escalation rules"
+      ],
+      "checks": [
+        "Separate reminders sent from acknowledgments and task completion evidence.",
+        "Flag conflicting date records without overwriting the confirmed calendar entry."
+      ],
+      "scenario": {
+        "title": "A task owner receives a reminder after an internal date changes",
+        "text": "Compare the task record to the approved change history and capture the discrepancy. Route it to the calendar owner before adjusting the reminder schedule. Once the owner confirms the correction, log the update and leave the original reminder visible in the audit trail."
+      },
+      "related": [
+        "legal-calendar-and-deadline-management",
+        "draft-case-status-reports"
+      ]
+    }
   },
   "legal-calendar-and-deadline-management": {
     "title": "Law Firm Calendar & Deadline Management",
@@ -1162,7 +1504,26 @@
         "answer": "Use separate statuses for source dates, dates pending attorney review, and dates confirmed by counsel. Only the firm-approved confirmed record feeds the final reminder workflow."
       }
     ],
-    "additionalExample": "A revised hearing notice gives a new start time but is silent about a briefing date. The assistant preserves both versions, highlights the possible dependency in the review packet, and marks the briefing date as awaiting counsel confirmation. After counsel records a decision, the approved date and reminder owner are updated together."
+    "additionalExample": "A revised hearing notice gives a new start time but is silent about a briefing date. The assistant preserves both versions, highlights the possible dependency in the review packet, and marks the briefing date as awaiting counsel confirmation. After counsel records a decision, the approved date and reminder owner are updated together.",
+    "guide": {
+      "audience": "Legal operations teams maintaining approved matter dates and shared calendars. Define who confirms each date, what counts as source evidence, and how changes are recorded.",
+      "inputs": [
+        "Source notice or attorney instruction and confirmed calendar owners",
+        "Calendar fields, time zone, and approved reminder settings"
+      ],
+      "checks": [
+        "Check date, time zone, matter ID, and source reference before publishing an approved entry.",
+        "Preserve prior calendar values and route any proposed change through the named confirmer."
+      ],
+      "scenario": {
+        "title": "An event notice and the shared calendar show different time zones",
+        "text": "Keep the confirmed entry visible and record both source references and time zones. Alert the authorized calendar owner before changing the event or reminder. Record the accepted local time, decision source, and notice recipients once the owner resolves the difference."
+      },
+      "related": [
+        "case-task-reminder-and-deadline-tracking-reports",
+        "case-file-management"
+      ]
+    }
   },
   "legal-document-translation-services": {
     "title": "Certified Legal Translation Coordination",
@@ -1206,7 +1567,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request for certified translation or an ambiguous legal term, keep the item open. Send the original records and the decision needed to the attorney or qualified language reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Firms coordinating translation requests for sensitive matter documents. Confirm target language, permitted translator access, and any certification requested by the legal reviewer.",
+      "inputs": [
+        "Approved source version, target language, and confidentiality instructions",
+        "Translator routing rules and certification or formatting requirements supplied by counsel"
+      ],
+      "checks": [
+        "Compare document and page references when a translation package comes back.",
+        "Record translator-supplied certification evidence separately from the firm’s acceptance decision."
+      ],
+      "scenario": {
+        "title": "A translation package leaves out a marked attachment",
+        "text": "Compare the returned files with the authorized source checklist and note the missing attachment. Ask the translation coordinator to confirm whether it was included in the approved assignment. Keep the package pending and submit the exception with the version references for the firm’s decision."
+      },
+      "related": [
+        "bilingual-spanish-legal-intake",
+        "immigration-case-administration"
+      ]
+    }
   },
   "consultation-scheduling": {
     "title": "Attorney Consultation Scheduling",
@@ -1250,7 +1630,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request for legal advice in a scheduling call, keep the item open. Send the original records and the decision needed to the designated attorney or intake supervisor, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake teams arranging approved consultations around reviewer availability and the caller’s preferences. Define how tentative slots, confirmations, and reschedules enter the queue.",
+      "inputs": [
+        "Approved scheduling rules and attorney availability windows",
+        "Caller contact preferences and authorized confirmation wording"
+      ],
+      "checks": [
+        "Distinguish proposed slots from approved bookings in the scheduler.",
+        "Check the time zone and handoff owner before an approved confirmation is sent."
+      ],
+      "scenario": {
+        "title": "A caller requests a different time before the firm confirms the first slot",
+        "text": "Record the new availability and keep the initial slot labeled tentative under policy. Ask the scheduling owner to confirm which slot can be offered. Update the intake record and preserve any outgoing confirmation reference after approval."
+      },
+      "related": [
+        "law-firm-call-answering",
+        "retainer-agreement-follow-up"
+      ]
+    }
   },
   "lead-screening": {
     "title": "Web Inquiry and Chat Lead Screening",
@@ -1294,7 +1693,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a possible conflict or question about accepting a matter, keep the item open. Send the original records and the decision needed to the authorized intake attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Intake staff handling new inquiries through approved forms, chat, and referral channels. Have the firm define factual questions and the owner for any screening decision.",
+      "inputs": [
+        "Approved screening questions and rules for consent or follow-up",
+        "Source inquiry record and escalation ownership by intake lane"
+      ],
+      "checks": [
+        "Keep unanswered and out-of-scope responses distinct in the intake register.",
+        "Record the decision owner without treating screening answers as firm acceptance."
+      ],
+      "scenario": {
+        "title": "A web inquiry skips a question required by the firm’s script",
+        "text": "Flag the missing answer and retain the source submission. Use the approved wording to request the factual clarification if contact permissions allow it. Return the inquiry to the named reviewer and keep acceptance status open until the firm records its decision."
+      },
+      "related": [
+        "intake-form-completion",
+        "intake-analytics-reporting"
+      ]
+    }
   },
   "offshore-legal-billing-audit": {
     "title": "Outside Counsel Invoice and Time Entry Audit Support",
@@ -1338,7 +1756,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a question requiring interpretation of an engagement or firm policy, keep the item open. Send the original records and the decision needed to the authorized billing reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing and legal operations teams preparing a sample for an authorized outside counsel invoice review. Agree on the policy version, invoice period, and reviewer before checking lines.",
+      "inputs": [
+        "Dated invoice sample and approved client billing guidelines",
+        "Rule cross-reference, supporting records, and reviewer assignment"
+      ],
+      "checks": [
+        "Link each observed variance to a line reference and the approved rule version.",
+        "Separate a potential variance from a confirmed adjustment approved by the owner."
+      ],
+      "scenario": {
+        "title": "An invoice line appears to follow an older billing guideline",
+        "text": "Identify the date of service and capture the versions of the rule available to the reviewer. Document the line and flag the applicable-version question before proposing any treatment. Return the workpaper with the supporting references and retain the reviewer’s decision."
+      },
+      "related": [
+        "billing-and-time-entry-support",
+        "legal-bookkeeping-iolta"
+      ]
+    }
   },
   "offshore-legal-client-communication-support": {
     "title": "Managed Law Firm Client Communication and Inquiry Support",
@@ -1382,7 +1819,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request for advice or an unconfirmed development, keep the item open. Send the original records and the decision needed to the responsible attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Matter teams coordinating approved operational updates with clients. Set permitted message categories, channels, and the attorney escalation path before taking a queue.",
+      "inputs": [
+        "Approved templates, authorized recipient list, and channel rules",
+        "Current matter status record and named attorney follow-up owners"
+      ],
+      "checks": [
+        "Confirm that draft status language matches the approved source and recipient permissions.",
+        "Separate sent messages, delivery receipts, and questions awaiting attorney review."
+      ],
+      "scenario": {
+        "title": "A client replies to a status update with a question about strategy",
+        "text": "Capture the reply in the firm’s approved workspace and apply the attorney review routing rules. Leave the strategy question unresolved in the communication queue. Record any approved acknowledgment and attach the owner’s follow-up status to the original message."
+      },
+      "related": [
+        "draft-case-status-reports",
+        "legal-intake-support"
+      ]
+    }
   },
   "legal-trademark-monitoring": {
     "title": "Trademark Filing and Opposition Monitoring Support for Law Firms",
@@ -1426,6 +1882,25 @@
         "question": "When should an open item go back for review?",
         "answer": "For a potential conflict requiring legal interpretation, keep the item open. Send the original records and the decision needed to the supervising trademark attorney, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Trademark teams managing administrative watch alerts from agreed sources. Start with the approved list of marks, jurisdictions, and counsel who reviews flagged records.",
+      "inputs": [
+        "Counsel-approved watch list, source list, and alert-routing rules",
+        "Prior monitoring register with filing identifiers and review owners"
+      ],
+      "checks": [
+        "Check that each alert includes the source record, observation date, and relevant filing identifier.",
+        "Identify duplicate notifications while preserving differences between underlying records."
+      ],
+      "scenario": {
+        "title": "Two watch feeds report similar entries with different filing numbers",
+        "text": "Save each filing reference and its observation date in the monitoring register. Flag the records for counsel without combining them based on the visible wording. Keep the source links and counsel’s eventual disposition together so the next review can trace what changed."
+      },
+      "related": [
+        "legal-research-support",
+        "corporate-records-support"
+      ]
+    }
   }
 }

@@ -53,3 +53,68 @@
   .sp-category ul { grid-template-columns: minmax(0, 1fr); }
   .sp-category { display: block; }
 }
+
+.service-detail-page.mapped-legal-guide .service-hero h1 {
+  font-size: clamp(2.15rem, 4.1vw, 4.1rem);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.service-detail-page.mapped-legal-guide .service-jump {
+  flex-wrap: wrap;
+  justify-content: center;
+  overflow: visible;
+}
+
+.service-detail-page.mapped-legal-guide .service-jump a {
+  font-size: .72rem;
+}
+
+.mapped-legal-guide :is(section, div)[id^="mapped-"],
+.mapped-legal-guide #scope {
+  scroll-margin-top: 3.25rem;
+}
+
+.mapped-legal-guide .cf-service-facts-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mapped-legal-guide .service-faq h2 {
+  text-align: center;
+}
+
+.mapped-legal-guide .mapped-legal-reference:empty {
+  display: none;
+}
+
+.mapped-legal-guide :is(.service-jump, .related-services, .cf-cta) ::selection {
+  background: var(--cf-paper);
+  color: var(--cf-ink);
+}
+
+@media (min-width: 901px) {
+  .service-detail-page.mapped-legal-guide :is(.service-scenarios, .related-services) > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .mapped-legal-guide .cf-service-facts-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mapped-legal-guide .cf-service-facts article + article {
+    border-top: 1px solid var(--cf-line);
+    border-left: 0;
+  }
+
+  .service-detail-page.mapped-legal-guide .service-jump {
+    position: static;
+    padding-inline: .5rem;
+  }
+
+  .mapped-legal-guide :is(section, div)[id^="mapped-"],
+  .mapped-legal-guide #scope {
+    scroll-margin-top: 0;
+  }
+}
