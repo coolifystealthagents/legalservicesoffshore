@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/legal-process-outsourcing.before.md",
   "before_sha256": "39c1f4d4fd2a598f99197bf7c14dbcb27dfca78e60618b4ae0494040ae4498b3",
   "audit_path": "publishing/humanizer/legal-process-outsourcing.audit.md",
-  "final_sha256": "03fa7eab5d0d17fb284c9654e8703e9468b38dd7a70320f903d6308132fb43a8",
+  "final_sha256": "b783222e7c147e36d8ed6184a1d57dbcdab73aac68cd12c9a15cc6e500056217",
   "passes": [
     "humanize",
     "audit",
