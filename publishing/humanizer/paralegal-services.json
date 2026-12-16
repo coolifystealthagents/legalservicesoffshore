@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/paralegal-services.before.md",
+  "before_sha256": "b75c1cf3a3aecb01bb8e304e07bde27aaa4ee0f38b69c23767dd48ae3e4d3f06",
+  "audit_path": "publishing/humanizer/paralegal-services.audit.md",
+  "final_sha256": "95d1d0103430604f8f2889d7cf3b38c655431757ae1bbb58638177e4e99de3bf",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Paralegal Services",
+    "Overview of paralegal services",
+    "Types of tasks handled by paralegals",
+    "Top paralegal service providers in key regions",
+    "Benefits of outsourcing paralegal work",
+    "How to select a paralegal service provider",
+    "Future outlook for paralegal services"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
