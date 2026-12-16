@@ -42,3 +42,10 @@
 
 
 .article-source-note{margin:18px 0 26px;color:var(--muted,#5b6575);font-size:15px;line-height:1.6}.article-source-note a{color:var(--accent,#0f8f73);font-weight:900;text-decoration:underline;text-underline-offset:3px}
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href$="/about"]) body main > section.parent-proof > div.container.parent-proof-grid > div > p.contact-kicker{color:#c68575!important}
+html:root:has(link[rel="canonical"][href$="/contact-us"]) body main > section.parent-proof.compact-parent-proof > div.container.parent-proof-grid > div.parent-proof-copy > p.contact-kicker{color:#c8a292!important}
+html:root:has(link[rel="canonical"][href$="/services"]) body main > section.cf-page-hero > div.cf-container.cf-page-grid > div.cf-page-copy > p.cf-eyebrow.cf-eyebrow--light{color:#8a928d!important}
+html:root:has(link[rel="canonical"][href$="/services"]) body main > section.cf-cta > div.cf-container.cf-cta-inner > div > p{color:#ffffff!important}
