@@ -272,7 +272,21 @@ function renderSectionBody(value: string | readonly string[], keyPrefix: string)
   let i = 0;
   while (i < paragraphs.length) {
     const paragraph = paragraphs[i];
-    if (paragraph.startsWith('- ')) {
+    if (paragraph.trim().startsWith('|') && paragraph.includes('\n')) {
+      const rows = paragraph.trim().split('\n').map((row) => row.trim()).filter(Boolean);
+      const cells = (row: string) => row.replace(/^\||\|$/g, '').split('|').map((cell) => cell.trim());
+      const header = cells(rows[0]);
+      const bodyRows = rows.slice(2).map(cells);
+      blocks.push(
+        <div className="table-wrap" key={`${keyPrefix}-table-${i}`} tabIndex={0} role="region" aria-label="Paralegal provider comparison table">
+          <table>
+            <thead><tr>{header.map((cell, idx) => <th key={idx}>{cell}</th>)}</tr></thead>
+            <tbody>{bodyRows.map((row, ri) => <tr key={ri}>{row.map((cell, ci) => <td key={ci}>{cell}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+      );
+      i++;
+    } else if (paragraph.startsWith('- ')) {
       const items: string[] = [];
       let start = i;
       while (i < paragraphs.length && paragraphs[i].startsWith('- ')) { items.push(paragraphs[i].slice(2)); i++; }
