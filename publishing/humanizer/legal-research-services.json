@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/legal-research-services.before.md",
+  "before_sha256": "a03259667c10675eba3c5bbc3f55e4025da9babb670c7dd4d91f9981bd2b1a55",
+  "audit_path": "publishing/humanizer/legal-research-services.audit.md",
+  "final_sha256": "b78f2026b95436445b49af65a169a8aa12fad4482d80f3e3ede1343062ff37ee",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Legal Research Services",
+    "Introduction to legal research services",
+    "Technologies and tools used in legal research",
+    "Types of court and case research services",
+    "Benefits of outsourcing legal research",
+    "Top providers and resources for legal research",
+    "Best practices for effective legal research",
+    "FAQ: What are the most effective legal research tools used by top law firms?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
