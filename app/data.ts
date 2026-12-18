@@ -109,9 +109,10 @@ export const serviceDetails = {
 import { december15BlogPosts } from './blog/blog-2026-12-15';
 import { december16BlogPosts } from './blog/blog-2026-12-16';
 import { december17BlogPosts } from './blog/blog-2026-12-17';
+import { december18BlogPosts } from './blog/blog-2026-12-18';
 
 type LegalBlogPost = { slug: string; title: string; seoTitle?: string; excerpt: string; minutes: number; socialImage?: string; featuredImage?: string; sections?: readonly { heading: string; body: string | readonly string[] }[]; sources?: readonly { name: string; url: string; note?: string }[] };
-export const blogPosts: LegalBlogPost[] = [...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts] as unknown as LegalBlogPost[];
+export const blogPosts: LegalBlogPost[] = [...december18BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts] as unknown as LegalBlogPost[];
 
 
 

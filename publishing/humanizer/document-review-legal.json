@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/document-review-legal.before.md",
+  "before_sha256": "70f7720641da7687a660475ac8d125a2350df09b666e0a3c39c40505588a67c7",
+  "audit_path": "publishing/humanizer/document-review-legal.audit.md",
+  "final_sha256": "5e444e398f522957155005de7b591c893c1a1709205ea7090f1e98317753f2d6",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Document Review Legal",
+    "Overview of the legal document review process",
+    "Key stages from start to finish",
+    "Tools and technologies supporting document review",
+    "Common challenges and how to overcome them",
+    "Role of document review in legal compliance",
+    "Tips for efficient and accurate document review"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
