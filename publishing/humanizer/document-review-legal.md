@@ -163,14 +163,17 @@ Small habits make a big gap over a long case. These tips are easy to start and e
 9. **Log your calls.** Keep a short note of rules, changes, and open asks. That helps at handoff time and in later checks.
 10. **Watch the plan.** Check progress on each mark every day. Raise risks early and don't hide them.
 
-**A walk through a simple flow:** Here's a made-up walk through for a small deal fight. The details are just examples, not real case results.
+**A step-by-step walk through:** This made-up example shows a small deal fight about a late ship. It is just an illustration, not a real case result.
 
-1. The firm writes the scope: find files on a late ship from week one to week nine. The file set is small at first.
-2. The team pulls mails, deals, and ship logs. They cut out exact copies and keep a source log.
-3. They run search terms and test the list on a small set. They tweak terms that pull in too much noise.
-4. The team reads the files and tags each one as on point or not. They flag privilege for a firm to check.
-5. A second person checks a small set and fixes any gaps. The team logs each fix.
-6. The firm signs off on the share. The team sends the files and keeps a full log.
+| Step | What the team does | Lead | Check before moving on |
+| --- | --- | --- | --- |
+| 1. Set the scope | Write one plan for the claim. It names the late shipment, the week one to week nine date range, and the file types to pull. | Firm lead | The firm signs off on the scope, the tag list, and the privilege rule. |
+| 2. Pull and log the files | Collect emails, contracts, bills, and ship logs. Record the source, date, and author of each file. | Review lead | Each file has a source path and a chain-of-custody note. |
+| 3. Sort and cut exact copies | Group the files by type and date. Remove exact duplicate copies and keep one clean copy of each page. | Review team | The duplicate log shows what was removed and which file stayed. |
+| 4. Test search terms | Run key terms on a small sample. Check if the terms find the right files and cut the noise. | Review team | The team records each changed term and why it changed. |
+| 5. Read and tag | Read each file against the plan. Tag it on point, off point, or private, and flag any privilege question for the firm. | Review team | Every flagged file goes to a firm lead for a call. |
+| 6. Check the work | A second person re-reads a sample of tags and notes. Fix misses and wrong tags, then log each fix. | Checker | The check log shows the error, the fix, and who checked it. |
+| 7. Hand off the files | Send the approved files with the scope, tag list, counts, and open items. Keep a full log for the firm. | Firm lead | The firm signs off on the share and the handoff note. |
 
 **A weekly check-in:** A short weekly call helps the firm and the team stay in step. Share the counts, the open asks, and any worry. Fix small gaps before they grow.
 
