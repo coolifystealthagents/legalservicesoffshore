@@ -286,11 +286,11 @@ export default function Home() {
           <div className="cf-container cf-team">
             <figure className="cf-team-media" data-reveal data-tilt data-tilt-strength="2">
               <img
-                src="/images/stealth-agents-team-bacolod.jpg"
-                alt="Official Stealth Agents team together in Bacolod, Philippines"
+                src="/section-images/M-PEOPLE-012.webp"
+                alt="Assistant meeting with colleagues"
                 loading="lazy"
               />
-              <figcaption>StealthAgents team · Bacolod City, Philippines</figcaption>
+              <figcaption>Illustration of a team meeting</figcaption>
             </figure>
             <div className="cf-team-copy" data-reveal style={{ '--cf-delay': '90ms' } as CSSProperties}>
               <p className="cf-eyebrow">The managed team behind the service</p>

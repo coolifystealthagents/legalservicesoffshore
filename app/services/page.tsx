@@ -124,7 +124,7 @@ export default function Services() {
                 <a className="cf-btn cf-btn--ink" href="/contact-us">Talk through the work ↗</a>
               </div>
               <div className="cf-feature-media">
-                <img src="/images/editorial/home-legal-operations-handoff-v2.webp" alt="Legal operations handoff prepared for attorney review" loading="lazy" />
+                <img src="/section-images/M-I23-002.webp" alt="Assistant organizing legal files" loading="lazy" />
               </div>
             </div>
           </div>
