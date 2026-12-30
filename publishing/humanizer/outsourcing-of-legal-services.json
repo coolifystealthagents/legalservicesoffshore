@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-of-legal-services.before.md",
+  "before_sha256": "4c4d7e43b6931b0f163f62b1d5913b44da95b37ec0fb5086d051c87532b29759",
+  "audit_path": "publishing/humanizer/outsourcing-of-legal-services.audit.md",
+  "final_sha256": "3e139fa2e622f00226cb132c41325c832ba8904014644c66bc9418ba04c406a3",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourcing of Legal Services",
+    "Introduction to outsourcing legal services",
+    "Types of legal services commonly outsourced",
+    "Benefits and risks of outsourcing legal work",
+    "How to hire lawyers and legal support offshore",
+    "Managing quality and confidentiality",
+    "Future trends in legal service outsourcing",
+    "FAQ: How do law firms ensure quality when outsourcing legal services?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
