@@ -111,10 +111,10 @@ import { december16BlogPosts } from './blog/blog-2026-12-16';
 import { december17BlogPosts } from './blog/blog-2026-12-17';
 import { december18BlogPosts } from './blog/blog-2026-12-18';
 import { december29BlogPosts } from './blog/blog-2026-12-29';
-import { december30BlogPosts } from './blog/blog-2026-12-30';
+import { december31BlogPosts } from './blog/blog-2026-12-31';
 
 type LegalBlogPost = { slug: string; title: string; seoTitle?: string; excerpt: string; minutes: number; socialImage?: string; featuredImage?: string; sections?: readonly { heading: string; body: string | readonly string[] }[]; sources?: readonly { name: string; url: string; note?: string }[] };
-export const blogPosts: LegalBlogPost[] = [...december30BlogPosts, ...december29BlogPosts, ...december18BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts] as unknown as LegalBlogPost[];
+export const blogPosts: LegalBlogPost[] = [...december31BlogPosts, ...december29BlogPosts, ...december18BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts] as unknown as LegalBlogPost[];
 
 
 

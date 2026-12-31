@@ -1,14 +1,14 @@
 import type { CSSProperties } from 'react';
 
-export const december30BlogPosts = [
+export const december31BlogPosts = [
   {
     "slug": "paralegal-services-provider",
     "title": "Paralegal Services Provider",
     "seoTitle": "paralegal services provider",
     "excerpt": "Explore paralegal services provider with practical steps, examples, and checks for deciding how to apply it to your workflow.",
     "minutes": 8,
-    "published": "2026-12-30",
-    "modified": "2026-12-30",
+    "published": "2026-12-31",
+    "modified": "2026-12-31",
     "featuredImage": "/thumbnails/december-30/legalservicesoffshore-paralegal-services-provider-2026-12-30.webp",
     "socialImage": "/thumbnails/december-30/legalservicesoffshore-paralegal-services-provider-2026-12-30.webp",
     "sections": [
