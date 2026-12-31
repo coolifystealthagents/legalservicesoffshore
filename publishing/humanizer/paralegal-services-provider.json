@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/paralegal-services-provider.before.md",
+  "before_sha256": "36381df5f995b0b9f2e7aadd91b0e9ed0c5fef3929e31ee9e9edc987ea92f46b",
+  "audit_path": "publishing/humanizer/paralegal-services-provider.audit.md",
+  "final_sha256": "504278eeec6014296a172b675c4eca9c6aa3dec30be99e58fcc8115e0b56eb29",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Paralegal Services Provider",
+    "What to expect from a paralegal services provider",
+    "Key services offered by paralegal providers",
+    "Profiles of top paralegal providers in San Diego and Baton Rouge",
+    "Benefits of engaging a paralegal service provider",
+    "How to evaluate and select a provider",
+    "Trends in paralegal service outsourcing"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
